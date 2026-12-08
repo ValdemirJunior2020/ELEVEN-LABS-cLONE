@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus Voice Studio</title>
+  <link rel="stylesheet" href="/assets/studio.css">
+  <script type="module" src="/assets/studio.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      Nexus <span>Voice Studio</span>
+    </a>
+    <div class="device" id="device" role="status"><span class="dot"></span><span>Checking engine…</span></div>
+  </header>
+
+  <div class="layout">
+    <nav class="rail" aria-label="Studio navigation">
+      <a class="active" href="#synthesis">Voice synthesis</a>
+      <a href="#direction">Performance</a>
+      <a href="#history">Recent takes</a>
+      <a class="source" href="https://github.com/ValdemirJunior2020/ELEVEN-LABS-cLONE">GitHub project ↗</a>
+    </nav>
+
+    <main id="synthesis">
+      <header class="page-title">
+        <h1>Voice synthesis</h1>
+        <p>Direct the performance, then listen to your take.</p>
+      </header>
+
+      <form id="speech-form">
+        <section class="panel script-panel" aria-labelledby="script-title">
+          <div class="panel-head">
+            <label class="section-title" id="script-title" for="script">Script</label>
+            <button class="quiet" type="button" id="example">Try an example</button>
+          </div>
+          <textarea id="script" name="text" maxlength="3000" required placeholder="Write or paste what you want the voice to say…"></textarea>
+          <div class="script-footer">
+            <span id="count">0 / 3,000</span>
+            <button class="generate" type="submit" id="generate">Generate audio</button>
+          </div>
+        </section>
+      </form>
+
+      <p class="status" id="render-status" role="status" aria-live="polite" hidden></p>
+
+      <section class="panel playback" aria-labelledby="output-title">
+        <div class="panel-head">
+          <h2 id="output-title">Playback</h2>
+          <time id="duration">0:00 / 0:00</time>
+        </div>
+        <div class="waveform">
+          <canvas id="waveform" aria-hidden="true"></canvas>
+          <p id="wave-hint">Your generated waveform will appear here.</p>
+        </div>
+        <div class="playback-controls" id="playback-controls" hidden>
+          <audio id="audio" controls preload="metadata" aria-label="Generated speech"></audio>
+          <a id="download" class="button" download>Download WAV</a>
+        </div>
+      </section>
+    </main>
+
+    <aside aria-label="Performance controls and recent takes">
+      <section class="panel direction" id="direction">
+        <h2>Performance</h2>
+        <div class="fields">
+          <label>Voice
+            <select name="speaker" form="speech-form">
+              <option value="Ryan">Ryan · Dynamic</option>
+              <option value="Aiden">Aiden · Bright</option>
+              <option value="Vivian">Vivian · Crisp</option>
+              <option value="Serena">Serena · Warm</option>
+              <option value="Uncle_Fu">Uncle Fu · Low and mellow</option>
+              <option value="Sohee">Sohee · Expressive</option>
+              <option>Dylan</option>
+              <option>Eric</option>
+              <option value="Ono_Anna">Ono Anna · Playful</option>
+            </select>
+          </label>
+          <label>Language
+            <select name="language" id="language" form="speech-form">
+              <option value="Auto">Auto-detect</option>
+              <option>English</option>
+              <option value="Portuguese">Português (Brasil)</option>
+            </select>
+          </label>
+        </div>
+        <fieldset>
+          <legend>Delivery</legend>
+          <div class="presets">
+            <label><input type="radio" name="style" value="Conversational" form="speech-form" checked><span>Conversation</span></label>
+            <label><input type="radio" name="style" value="Dramatic" form="speech-form"><span>Drama</span></label>
+            <label><input type="radio" name="style" value="Comedy" form="speech-form"><span>Comedy</span></label>
+            <label><input type="radio" name="style" value="Heartfelt" form="speech-form"><span>Heartfelt</span></label>
+            <label><input type="radio" name="style" value="Whisper" form="speech-form"><span>Whisper</span></label>
+            <label><input type="radio" name="style" value="Energetic" form="speech-form"><span>Energetic</span></label>
+          </div>
+        </fieldset>
+        <div class="fields">
+          <label>Pace
+            <select name="pace" form="speech-form">
+              <option>Slow</option>
+              <option selected>Natural</option>
+              <option>Fast</option>
+            </select>
+          </label>
+          <label><span>Intensity <output id="intensity-display" for="intensity">3 / 5</output></span>
+            <input form="speech-form" id="intensity" name="intensity" type="range" min="1" max="5" value="3">
+          </label>
+        </div>
+        <label>Actor direction <span class="optional">Optional</span>
+          <textarea form="speech-form" name="direction" maxlength="400" rows="3" placeholder="Start calmly. Pause before the last line and deliver it like a punchline."></textarea>
+        </label>
+      </section>
+
+      <section class="panel history" id="history">
+        <h2>Recent takes</h2>
+        <p class="muted" id="no-takes">Takes appear here during this session.</p>
+        <ul id="takes"></ul>
+      </section>
+    </aside>
+  </div>
+</body>
+</html>

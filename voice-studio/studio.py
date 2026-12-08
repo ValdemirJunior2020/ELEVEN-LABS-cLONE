@@ -1,0 +1,173 @@
+"""Local performance-directed speech studio."""
+
+import argparse
+import io
+import logging
+import math
+import re
+import threading
+import wave
+from pathlib import Path
+from typing import Literal
+
+import numpy as np
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse, Response
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, Field, field_validator
+
+MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+WEB = Path(__file__).with_name("web")
+PRESETS = {
+    "Conversational": "Speak as if talking to one person. Use natural phrasing and understated emphasis.",
+    "Dramatic": "Build tension with thoughtful pauses, emphasizing key words and letting the final line land.",
+    "Comedy": "Use a dry setup and playful delivery. Pause just before the punchline, then land it with comic timing.",
+    "Heartfelt": "Speak warmly and sincerely. Leave room for reflection and gently emphasize emotional words.",
+    "Whisper": "Use a quiet, intimate, breathy delivery, with restrained volume and clear words.",
+    "Energetic": "Use upbeat energy, lively pitch movement, and crisp emphasis without shouting.",
+}
+INTENSITY = {1: "subtle", 2: "gentle", 3: "clear and natural", 4: "strong", 5: "very expressive"}
+PACE = {
+    "Slow": "Take your time. Leave space between ideas and articulate each phrase.",
+    "Natural": "Keep a natural speaking pace.",
+    "Fast": "Speak briskly while keeping every word audible.",
+}
+logger = logging.getLogger(__name__)
+
+
+class SpeechRequest(BaseModel):
+    text: str = Field(min_length=1, max_length=3000)
+    speaker: Literal["Ryan", "Aiden", "Vivian", "Serena", "Uncle_Fu", "Sohee", "Dylan", "Eric", "Ono_Anna"] = "Ryan"
+    language: Literal["Auto", "English", "Portuguese"] = "Auto"
+    style: Literal["Conversational", "Dramatic", "Comedy", "Heartfelt", "Whisper", "Energetic"] = "Conversational"
+    pace: Literal["Slow", "Natural", "Fast"] = "Natural"
+    intensity: int = Field(default=3, ge=1, le=5, strict=True)
+    direction: str = Field(default="", max_length=400)
+
+    @field_validator("text")
+    @classmethod
+    def validate_script(cls, value: str) -> str:
+        if not value.strip():
+            raise ValueError("Enter a script before generating speech.")
+        return value.strip()
+
+
+def split_script(text: str, limit: int = 400):
+    for paragraph in re.split(r"\n\s*\n", text):
+        remaining = " ".join(paragraph.split())
+        while len(remaining) > limit:
+            window = remaining[:limit + 1]
+            sentences = list(re.finditer(r"[.!?…][\"”’']?\s", window))
+            boundary = sentences[-1].end() if sentences else window.rfind(" ")
+            if boundary <= 0:
+                boundary = limit
+            yield remaining[:boundary].strip(), 0.16
+            remaining = remaining[boundary:].lstrip()
+        if remaining:
+            yield remaining, 0.32
+
+
+def direction_for(request: SpeechRequest) -> str:
+    language = "Use natural Brazilian Portuguese pronunciation." if request.language == "Portuguese" else ""
+    custom = request.direction.strip()
+    return " ".join(filter(None, [
+        PRESETS[request.style],
+        f"Keep the emotion {INTENSITY[request.intensity]}.",
+        PACE[request.pace],
+        language,
+        f"Additional performance direction (takes priority): {custom}" if custom else "",
+    ]))
+
+
+class SpeechEngine:
+    def __init__(self, require_amd: bool):
+        self.require_amd = require_amd
+        self.model = None
+        self.lock = threading.Lock()
+
+    def device(self):
+        import torch
+
+        if not torch.cuda.is_available():
+            raise RuntimeError("A GPU was not detected. Install GPU-enabled PyTorch and check your driver.")
+        if self.require_amd and not torch.version.hip:
+            raise RuntimeError("AMD mode requires the ROCm build of PyTorch.")
+        return torch.cuda.get_device_name(0)
+
+    def generate(self, request: SpeechRequest, text: str, direction: str):
+        import torch
+        from qwen_tts import Qwen3TTSModel
+
+        if self.model is None:
+            self.device()
+            self.model = Qwen3TTSModel.from_pretrained(
+                MODEL, device_map="cuda:0", dtype=torch.float16, attn_implementation="eager",
+            )
+        with torch.inference_mode():
+            clips, sample_rate = self.model.generate_custom_voice(
+                text=text, language=request.language, speaker=request.speaker, instruct=direction,
+            )
+        return clips[0], sample_rate
+
+
+def render_wav(engine: SpeechEngine, request: SpeechRequest) -> bytes:
+    direction = direction_for(request)
+    output = io.BytesIO()
+    segments = list(split_script(request.text))
+    with wave.open(output, "wb") as audio:
+        audio.setnchannels(1)
+        audio.setsampwidth(2)
+        for index, (text, pause) in enumerate(segments):
+            samples, rate = engine.generate(request, text, direction)
+            samples = np.asarray(samples).reshape(-1)
+            if not samples.size or not np.isfinite(samples).all():
+                raise RuntimeError("The speech model returned invalid audio.")
+            if index == 0:
+                audio.setframerate(rate)
+            elif rate != audio.getframerate():
+                raise RuntimeError("Sample rate changed between speech segments.")
+            audio.writeframesraw((np.clip(samples, -1, 1) * 32767).astype("<i2").tobytes())
+            if index < len(segments) - 1:
+                audio.writeframesraw(b"\x00\x00" * math.floor(rate * pause))
+    return output.getvalue()
+
+
+def create_app(engine: SpeechEngine) -> FastAPI:
+    app = FastAPI(title="Nexus Voice Studio", docs_url=None, redoc_url=None)
+    app.mount("/assets", StaticFiles(directory=WEB), name="assets")
+
+    @app.get("/")
+    def index():
+        return FileResponse(WEB / "index.html")
+
+    @app.get("/api/status")
+    def status():
+        try:
+            return {"ready": True, "device": engine.device(), "model_loaded": engine.model is not None}
+        except (ImportError, RuntimeError, OSError) as error:
+            return {"ready": False, "message": str(error)}
+
+    @app.post("/api/speech")
+    def speech(request: SpeechRequest):
+        if not engine.lock.acquire(blocking=False):
+            raise HTTPException(409, "A take is already rendering. Try again when it finishes.")
+        try:
+            engine.device()
+            return Response(render_wav(engine, request), media_type="audio/wav", headers={"Cache-Control": "no-store"})
+        except Exception as error:
+            logger.exception("Speech generation failed")
+            raise HTTPException(503, f"Speech generation failed. {error}") from error
+        finally:
+            engine.lock.release()
+
+    return app
+
+
+if __name__ == "__main__":
+    import uvicorn
+
+    parser = argparse.ArgumentParser(description="Run Nexus Voice Studio locally.")
+    parser.add_argument("--port", type=int, default=8776)
+    parser.add_argument("--amd", action="store_true")
+    args = parser.parse_args()
+    uvicorn.run(create_app(SpeechEngine(require_amd=args.amd)), host="127.0.0.1", port=args.port)
