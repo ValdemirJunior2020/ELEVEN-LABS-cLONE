@@ -1,0 +1,30 @@
+name: Import BernieTv source
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-bernie-source.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Import pinned source into main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git clone --branch main "https://github.com/${GITHUB_REPOSITORY}.git" studio
+          cd studio
+          if [ -f LICENSE ] && [ -d StyleTTS2 ]; then exit 0; fi
+          upstream=5c3aff322c172ae714c57e930057065982f9f8a8
+          git fetch https://github.com/BernieTv/ElevenLabs-Clone.git "$upstream"
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git merge --allow-unrelated-histories -s ours --no-commit "$upstream"
+          git diff-tree --no-commit-id --name-only -z -r "$upstream^!" |
+            while IFS= read -r -d '' file; do
+              if [ "$file" != README.md ]; then git checkout "$upstream" -- "$file"; fi
+            done
+          git commit -m "Import BernieTv's original audio stack"
+          git push origin HEAD:main
