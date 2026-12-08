@@ -7,23 +7,16 @@ Recent takes are kept in the open browser tab.
 
 ## Run on Windows 11 with AMD Radeon
 
-Install [64-bit Python 3.12](https://www.python.org/downloads/windows/) and the Radeon driver listed in
-[AMD's Windows PyTorch instructions](https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-7.2.1/docs/install/installrad/windows/install-pytorch.html).
-AMD ROCm 7.2.1 lists the RX 9060 XT as supported. Run these commands in Windows Command Prompt from the repo folder.
+1. Install [64-bit Python 3.12](https://www.python.org/downloads/windows/) and the
+   [Radeon driver specified by AMD for ROCm 7.2.1](https://www.amd.com/en/resources/support-articles/release-notes/RN-AMDGPU-WINDOWS-PYTORCH-7-2-1.html).
+2. Double-click `START-AMD.bat` and then open [the local studio](http://127.0.0.1:8776).
 
-```bat
-py -3.12 -m venv voice-studio\.venv
-call voice-studio\.venv\Scripts\activate.bat
-```
+On its first successful launch, the launcher creates a Python environment inside `voice-studio`,
+installs AMD ROCm and PyTorch, checks GPU compute, and installs the studio dependencies.
+Later launches use those installed packages. If a step fails, the window stays open with the detailed error.
+Use the [AMD Windows PyTorch instructions](https://rocm.docs.amd.com/projects/radeon-ryzen/en/docs-7.2.1/docs/install/installrad/windows/install-pytorch.html)
+for driver or ROCm issues.
 
-Run both AMD pip commands from the linked AMD instructions in that same Command Prompt. Then run:
-
-```bat
-python -m pip install -r voice-studio\requirements.txt
-START-AMD.bat
-```
-
-Open [the local studio](http://127.0.0.1:8776). The launcher checks for ROCm and a detected GPU.
 The first render downloads Qwen's 1.7B CustomVoice model. Keep the server running while using the studio.
 The expressive studio uses its own local server and needs no AWS account or API key.
 
