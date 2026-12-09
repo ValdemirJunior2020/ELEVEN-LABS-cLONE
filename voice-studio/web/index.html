@@ -20,7 +20,7 @@
     <nav class="rail" aria-label="Studio navigation">
       <a class="active" href="#synthesis">Voice synthesis</a>
       <a href="#direction">Performance</a>
-      <a href="#history">Recent takes</a>
+      <a href="#history">Saved audios</a>
       <a class="source" href="https://github.com/ValdemirJunior2020/ELEVEN-LABS-cLONE">GitHub project ↗</a>
     </nav>
 
@@ -32,6 +32,10 @@
 
       <form id="speech-form">
         <section class="panel script-panel" aria-labelledby="script-title">
+          <div class="title-field">
+            <label for="take-title">Audio title</label>
+            <input id="take-title" name="title" type="text" maxlength="100" placeholder="e.g. Espírito Santo, Fica Aqui">
+          </div>
           <div class="panel-head">
             <label class="section-title" id="script-title" for="script">Script</label>
             <button class="quiet" type="button" id="example">Try an example</button>
@@ -44,6 +48,10 @@
         </section>
       </form>
 
+      <div class="render-progress" id="render-progress" hidden>
+        <span class="loading-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>Elapsed <time id="render-timer">0:00</time></span>
+      </div>
       <p class="status" id="render-status" role="status" aria-live="polite" hidden></p>
 
       <section class="panel playback" aria-labelledby="output-title">
@@ -62,7 +70,7 @@
       </section>
     </main>
 
-    <aside aria-label="Performance controls and recent takes">
+    <aside aria-label="Performance controls and saved audios">
       <section class="panel direction" id="direction">
         <h2>Performance</h2>
         <div class="fields">
@@ -116,8 +124,8 @@
       </section>
 
       <section class="panel history" id="history">
-        <h2>Recent takes</h2>
-        <p class="muted" id="no-takes">Takes appear here during this session.</p>
+        <h2>Saved audios</h2>
+        <p class="muted" id="library-status" role="status">Loading saved audios…</p>
         <ul id="takes"></ul>
       </section>
     </aside>

@@ -91,3 +91,6 @@
 # Logs
 **/logs/
 **/*.log
+
+# Local Voice Studio recordings
+/audios/

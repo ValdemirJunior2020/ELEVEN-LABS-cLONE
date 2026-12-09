@@ -9,15 +9,19 @@ import threading
 import wave
 from pathlib import Path
 from typing import Literal
+from urllib.parse import quote
 
 import numpy as np
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse, Response
+from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
+from audio_library import list_takes, save_take
+
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
 WEB = Path(__file__).with_name("web")
+AUDIOS = Path(__file__).resolve().parent.parent / "audios"
 PRESETS = {
     "Conversational": "Speak as if talking to one person. Use natural phrasing and understated emphasis.",
     "Dramatic": "Build tension with thoughtful pauses, emphasizing key words and letting the final line land.",
@@ -37,6 +41,7 @@ logger = logging.getLogger(__name__)
 
 class SpeechRequest(BaseModel):
     text: str = Field(min_length=1, max_length=3000)
+    title: str = Field(default="", max_length=100)
     speaker: Literal["Ryan", "Aiden", "Vivian", "Serena", "Uncle_Fu", "Sohee", "Dylan", "Eric", "Ono_Anna"] = "Ryan"
     language: Literal["Auto", "English", "Portuguese"] = "Auto"
     style: Literal["Conversational", "Dramatic", "Comedy", "Heartfelt", "Whisper", "Energetic"] = "Conversational"
@@ -132,7 +137,7 @@ def render_wav(engine: SpeechEngine, request: SpeechRequest) -> bytes:
     return output.getvalue()
 
 
-def create_app(engine: SpeechEngine) -> FastAPI:
+def create_app(engine: SpeechEngine, audio_dir: Path = AUDIOS) -> FastAPI:
     app = FastAPI(title="Nexus Voice Studio", docs_url=None, redoc_url=None)
     app.mount("/assets", StaticFiles(directory=WEB), name="assets")
 
@@ -147,13 +152,44 @@ def create_app(engine: SpeechEngine) -> FastAPI:
         except (ImportError, RuntimeError, OSError) as error:
             return {"ready": False, "message": str(error)}
 
+    @app.get("/api/takes")
+    def takes():
+        try:
+            return list_takes(audio_dir)
+        except OSError as error:
+            logger.exception("Could not read the audio folder")
+            raise HTTPException(500, "Could not open the audio folder.") from error
+
+    @app.get("/api/takes/{filename}")
+    def playback(filename: str):
+        if any(character in filename for character in ("/", "\\", ":", "\0")):
+            raise HTTPException(404, "Recording not found.")
+        path = audio_dir / filename
+        if path.suffix.lower() != ".wav" or path.is_symlink() or not path.is_file():
+            raise HTTPException(404, "Recording not found.")
+        return FileResponse(path, media_type="audio/wav")
+
     @app.post("/api/speech")
     def speech(request: SpeechRequest):
         if not engine.lock.acquire(blocking=False):
             raise HTTPException(409, "A take is already rendering. Try again when it finishes.")
         try:
             engine.device()
-            return Response(render_wav(engine, request), media_type="audio/wav", headers={"Cache-Control": "no-store"})
+            wav = render_wav(engine, request)
+            title = " ".join(request.title.replace("\0", "").split())
+            if not title:
+                title = " ".join(request.text.replace("\0", "").split()[:9])[:100].rstrip() or "Recording"
+            try:
+                saved = save_take(audio_dir, title, wav, request.speaker, request.style)
+            except OSError as error:
+                logger.exception("Could not save WAV")
+                raise HTTPException(500, f"Could not save the recording in {audio_dir}. {error}") from error
+            return FileResponse(saved, media_type="audio/wav", headers={
+                "Cache-Control": "no-store",
+                "X-Take-Filename": quote(saved.name),
+            })
+        except HTTPException:
+            raise
         except Exception as error:
             logger.exception("Speech generation failed")
             raise HTTPException(503, f"Speech generation failed. {error}") from error

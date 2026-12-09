@@ -5,8 +5,10 @@ const audio = find("audio");
 const canvas = find("waveform");
 const context = canvas.getContext("2d");
 const takeList = find("takes");
-const takes = [];
+const libraryStatus = find("library-status");
 let active;
+let selection = 0;
+let libraryVersion = 0;
 
 function samplePeaks(buffer, bars = 100) {
   // The local speech endpoint returns a standard mono PCM16 WAV.
@@ -64,40 +66,75 @@ function updatePlayback() {
   drawWaveform();
 }
 
-function showTake(take) {
-  active = take;
-  audio.src = take.url;
+async function showTake(filename, wav) {
+  const currentSelection = ++selection;
+  if (!wav) {
+    const response = await fetch("/api/takes/" + encodeURIComponent(filename), { cache: "no-store" });
+    if (!response.ok) throw new Error("Could not open this recording. Refresh the list if the file was moved.");
+    wav = await response.blob();
+  }
+  const peaks = samplePeaks(await wav.arrayBuffer());
+  if (currentSelection !== selection) return;
+  const previous = active;
+  active = { filename, peaks, url: URL.createObjectURL(wav) };
+  audio.src = active.url;
   const download = find("download");
-  download.href = take.url;
-  download.download = take.filename;
+  download.href = active.url;
+  download.download = filename;
+  if (previous) URL.revokeObjectURL(previous.url);
   find("wave-hint").hidden = true;
   find("playback-controls").hidden = false;
-  for (const button of takeList.querySelectorAll("button")) {
-    button.setAttribute("aria-pressed", String(button.dataset.take === take.filename));
-  }
+  updateTakeSelection();
   updatePlayback();
 }
 
-function addTake(take) {
-  takes.unshift(take);
-  if (takes.length > 12) {
-    URL.revokeObjectURL(takes.pop().url);
-    takeList.lastElementChild.remove();
+function updateTakeSelection() {
+  for (const button of takeList.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.take === active?.filename));
   }
+}
+
+function takeRow(take) {
   const row = document.createElement("li");
   const button = document.createElement("button");
   button.type = "button";
   button.dataset.take = take.filename;
   const title = document.createElement("strong");
   title.textContent = take.title;
+  title.title = take.title;
   const detail = document.createElement("span");
-  detail.textContent = take.speaker + " · " + take.style + " · " + take.time;
+  const time = new Date(take.saved_at).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
+  detail.textContent = [take.speaker.replaceAll("_", " "), take.style, time].filter(Boolean).join(" · ");
   button.append(title, detail);
-  button.addEventListener("click", () => showTake(take));
+  button.addEventListener("click", async () => {
+    try {
+      await showTake(take.filename);
+      libraryStatus.hidden = true;
+    } catch (error) {
+      libraryStatus.textContent = error.message;
+      libraryStatus.hidden = false;
+    }
+  });
   row.append(button);
-  takeList.prepend(row);
-  find("no-takes").hidden = true;
-  showTake(take);
+  return row;
+}
+
+async function loadTakes() {
+  const version = ++libraryVersion;
+  try {
+    const response = await fetch("/api/takes", { cache: "no-store" });
+    if (!response.ok) throw new Error("Could not load saved audios.");
+    const takes = await response.json();
+    if (version !== libraryVersion) return;
+    takeList.replaceChildren(...takes.map(takeRow));
+    libraryStatus.hidden = takes.length > 0;
+    libraryStatus.textContent = "Generated audios will appear here.";
+    updateTakeSelection();
+  } catch (error) {
+    if (version !== libraryVersion) return;
+    libraryStatus.hidden = false;
+    libraryStatus.textContent = error.message;
+  }
 }
 
 function renderStatus(message, error = false) {
@@ -145,6 +182,12 @@ form.addEventListener("submit", async (event) => {
   button.disabled = true;
   button.textContent = "Rendering…";
   renderStatus("Preparing the speech engine…");
+  const started = performance.now();
+  const elapsed = () => clock((performance.now() - started) / 1000);
+  const timer = find("render-timer");
+  timer.textContent = elapsed();
+  find("render-progress").hidden = false;
+  const ticker = setInterval(() => { timer.textContent = elapsed(); }, 250);
   try {
     const engine = await showEngine();
     if (!engine?.ready) throw new Error(engine?.message || "The speech engine is unavailable.");
@@ -159,21 +202,16 @@ form.addEventListener("submit", async (event) => {
       const detail = Array.isArray(data.detail) ? data.detail[0]?.msg : data.detail;
       throw new Error(detail || "The studio could not render this take.");
     }
-    const wav = await response.blob();
-    const now = new Date();
-    addTake({
-      title: settings.text.split(/\s+/).slice(0, 9).join(" "),
-      style: settings.style,
-      speaker: settings.speaker.replaceAll("_", " "),
-      time: now.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }),
-      url: URL.createObjectURL(wav),
-      filename: "nexus-take-" + now.getTime() + ".wav",
-      peaks: samplePeaks(await wav.arrayBuffer()),
-    });
-    renderStatus("Take ready.");
+    const filename = decodeURIComponent(response.headers.get("X-Take-Filename") || "");
+    if (!filename) throw new Error("Restart the studio to enable automatic saving.");
+    await showTake(filename, await response.blob());
+    void loadTakes();
+    renderStatus("Saved to audios in " + elapsed() + ".");
   } catch (error) {
     renderStatus(error.message, true);
   } finally {
+    clearInterval(ticker);
+    find("render-progress").hidden = true;
     button.disabled = false;
     button.textContent = "Generate audio";
   }
@@ -201,3 +239,4 @@ audio.addEventListener("timeupdate", updatePlayback);
 new ResizeObserver(drawWaveform).observe(canvas);
 updateCount();
 void showEngine();
+void loadTakes();

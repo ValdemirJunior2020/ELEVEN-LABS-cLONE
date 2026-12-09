@@ -3,7 +3,9 @@
 A local speech studio built on [BernieTv's ElevenLabs-Clone](https://github.com/BernieTv/ElevenLabs-Clone).
 Generate English or Brazilian Portuguese speech with Qwen3-TTS and direct the read with six presets,
 pace, intensity, and plain-language acting notes. Play each take, inspect its waveform, and download the WAV.
-Recent takes are kept in the open browser tab.
+Give the recording a title before generating. Finished takes automatically save as titled WAV files in the
+repository's `audios` folder and appear under **Saved audios** after a refresh or restart. Repeated titles get a numbered suffix.
+If you leave the title blank, the studio uses the beginning of the script.
 
 ## Run on Windows 11 with AMD Radeon
 
