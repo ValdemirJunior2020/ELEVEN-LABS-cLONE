@@ -29,6 +29,7 @@ PRESETS = {
     "Heartfelt": "Speak warmly and sincerely. Leave room for reflection and gently emphasize emotional words.",
     "Whisper": "Use a quiet, intimate, breathy delivery, with restrained volume and clear words.",
     "Energetic": "Use upbeat energy, lively pitch movement, and crisp emphasis without shouting.",
+    "Warrior": "Deliver a cinematic motivational speech with a grounded, commanding voice and controlled vocal grit. Vary projection dramatically; never scream continuously.",
 }
 INTENSITY = {1: "subtle", 2: "gentle", 3: "clear and natural", 4: "strong", 5: "very expressive"}
 PACE = {
@@ -44,10 +45,10 @@ class SpeechRequest(BaseModel):
     title: str = Field(default="", max_length=100)
     speaker: Literal["Ryan", "Aiden", "Vivian", "Serena", "Uncle_Fu", "Sohee", "Dylan", "Eric", "Ono_Anna"] = "Ryan"
     language: Literal["Auto", "English", "Portuguese"] = "Auto"
-    style: Literal["Conversational", "Dramatic", "Comedy", "Heartfelt", "Whisper", "Energetic"] = "Conversational"
+    style: Literal["Conversational", "Dramatic", "Comedy", "Heartfelt", "Whisper", "Energetic", "Warrior"] = "Conversational"
     pace: Literal["Slow", "Natural", "Fast"] = "Natural"
     intensity: int = Field(default=3, ge=1, le=5, strict=True)
-    direction: str = Field(default="", max_length=400)
+    direction: str = Field(default="", max_length=1200)
 
     @field_validator("text")
     @classmethod
@@ -72,13 +73,39 @@ def split_script(text: str, limit: int = 400):
             yield remaining, 0.32
 
 
-def direction_for(request: SpeechRequest) -> str:
+WARRIOR_BEATS = {
+    "quiet": "Speak softly and intimately, with vulnerability, slow deliberate phrasing and a low grounded register.",
+    "build": "Build conviction and urgency, with chest resonance and controlled vocal grit.",
+    "power": "Project fiercely, almost shouting with controlled intensity, a commanding low register and clear consonants. Do not distort or scream.",
+    "resolve": "Deliver a powerful, triumphant conclusion with strong projection and a deliberate final cadence.",
+}
+
+def warrior_segments(text: str):
+    # Blank lines or single line breaks define independently directed beats.
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    if len(lines) == 1:
+        lines = re.split(r'(?<=[.!?])\s+', lines[0])
+    beats = []
+    for index, line in enumerate(lines):
+        letters = [c for c in line if c.isalpha()]
+        uppercase = len(letters) >= 3 and sum(c.isupper() for c in letters) / len(letters) >= 0.8
+        position = index / max(1, len(lines) - 1)
+        beat = "power" if uppercase or line.endswith("!") else (
+            "quiet" if position < 0.25 else "resolve" if position >= 0.85 else "build"
+        )
+        for chunk, pause in split_script(line):
+            beats.append((chunk, max(pause, 0.48 if beat == "power" else 0.25), beat))
+    return beats
+
+
+def direction_for(request: SpeechRequest, beat: str = "") -> str:
     language = "Use natural Brazilian Portuguese pronunciation." if request.language == "Portuguese" else ""
     custom = request.direction.strip()
     return " ".join(filter(None, [
         PRESETS[request.style],
         f"Keep the emotion {INTENSITY[request.intensity]}.",
         PACE[request.pace],
+        WARRIOR_BEATS.get(beat, "") if request.style == "Warrior" else "",
         language,
         f"Additional performance direction (takes priority): {custom}" if custom else "",
     ]))
@@ -116,14 +143,15 @@ class SpeechEngine:
 
 
 def render_wav(engine: SpeechEngine, request: SpeechRequest) -> bytes:
-    direction = direction_for(request)
     output = io.BytesIO()
-    segments = list(split_script(request.text))
+    segments = warrior_segments(request.text) if request.style == "Warrior" else [
+        (text, pause, "") for text, pause in split_script(request.text)
+    ]
     with wave.open(output, "wb") as audio:
         audio.setnchannels(1)
         audio.setsampwidth(2)
-        for index, (text, pause) in enumerate(segments):
-            samples, rate = engine.generate(request, text, direction)
+        for index, (text, pause, beat) in enumerate(segments):
+            samples, rate = engine.generate(request, text, direction_for(request, beat))
             samples = np.asarray(samples).reshape(-1)
             if not samples.size or not np.isfinite(samples).all():
                 raise RuntimeError("The speech model returned invalid audio.")

@@ -218,6 +218,16 @@ form.addEventListener("submit", async (event) => {
 });
 
 script.addEventListener("input", updateCount);
+document.querySelectorAll('input[name="style"]').forEach((radio) => {
+  radio.addEventListener("change", () => {
+    const warrior = radio.value === "Warrior" && radio.checked;
+    find("warrior-hint").hidden = !warrior;
+    if (warrior) {
+      find("intensity").value = "5";
+      find("intensity-display").value = "5 / 5";
+    }
+  });
+});
 find("intensity").addEventListener("input", (event) => {
   find("intensity-display").value = event.target.value + " / 5";
 });
