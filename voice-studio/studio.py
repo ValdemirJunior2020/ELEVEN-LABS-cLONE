@@ -224,6 +224,8 @@ def create_app(engine: SpeechEngine, audio_dir: Path = AUDIOS) -> FastAPI:
         finally:
             engine.lock.release()
 
+    from episode_studio import install_episode_routes
+    install_episode_routes(app, engine, SpeechRequest, render_wav)
     return app
 
 

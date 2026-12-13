@@ -1,0 +1,722 @@
+[
+  {
+    "number": 1,
+    "title": "The Walking Red Flag",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Girl! What's happening?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "OLIVIA! Remember that guy who said he wasn't ready for a relationship?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Oh no. What happened now?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He got a girlfriend! THREE DAYS LATER!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Well, apparently he was ready.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "AND SHE HAS MY NAME!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Girl, even Netflix couldn't write this.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Should I block him?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie, you said that last Tuesday.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Fine! I'll block him. Right after I check his Instagram.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Lord, give me patience!",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "He Texted Me Again",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Sophie, please tell me you called about something peaceful.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He texted me! Hey, stranger! Two words, Olivia. TWO WORDS!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Apparently punctuation is too much commitment.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He said he misses my energy.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Your energy or your unlimited emotional support?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Should I reply with something mysterious?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Try silence. Very mysterious.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I already typed a paragraph and deleted it six times.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Put the phone down and make some tea.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Fine. But what if he texts while the kettle boils?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Then the kettle has better timing than he does.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "The Worst Date Ever",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "How was your date?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He brought his mother!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "To dinner?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "YES! She ordered for him, Olivia!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "At least you met the family early.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Then he asked me to split his mother's dessert.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Absolutely not.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I escaped by pretending my parking meter was expiring.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "You don't drive.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I KNOW! That's how desperate I was.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Next time, let's just order pizza.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "The Instagram Detective",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Why are you whispering?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I liked his photo from 2018.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Oh, Sophie.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I unliked it so fast I nearly sprained my thumb.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "The notification probably already arrived.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Can I move to another country?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "You could start by closing the app.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "What if I say my cat did it?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "You don't have a cat.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Then I need to adopt one immediately.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Please do not adopt an alibi.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "The Accidental Voice Message",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Hello? You sound terrified.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I sent him the voice note meant for you!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Which voice note?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The one where I called him a walking customer service complaint.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Oh dear.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "AND I DID AN IMPRESSION OF HIM!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Did he respond?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He sent a laughing emoji.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Well, at least someone appreciates your talent.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Should I pretend it was a podcast audition?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie, just apologize and retire the microphone.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "The Revenge Dress",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Are you ready for the party?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I bought a dress that says I have moved on.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Does it also say how much it cost?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Don't bring mathematics into my healing journey!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Are you going for yourself or for him?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "For myself. Obviously. But I hope he sees me.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Wear it because you love it.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Fine. And if he approaches me?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Say hello and go dance with your friends.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Can I at least make a dramatic entrance?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Only if you promise not to trip.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Guess Who's at the Door?",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Sophie, what's that noise?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Someone knocked! I thought it was him.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "And?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "It was a delivery driver. With flowers!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Who sent them?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "ME! I forgot I ordered myself flowers yesterday.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "That's actually rather lovely.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I even wrote myself a mysterious romantic note.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "What did it say?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "To the most fabulous woman I know. From someone with excellent taste.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Finally, a romance I can support.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Single and Fabulous",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "You sound unusually calm today.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I've decided to be single and fabulous.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "That's wonderful.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I made a vision board. It has vacations, books, and absolutely no men.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Excellent start.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Although there is a handsome chef in the corner.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Is he there because of the food?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Of course. I am healing, not blind.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Let's celebrate with dinner.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes! Somewhere that serves dessert without emotional complications.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Now that's a plan.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "The Handsome Neighbor",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "What's new in the neighborhood?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "A new neighbor moved in. He helped me carry my groceries.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "That's nice.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He smiled, Olivia. With BOTH dimples!",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "A smile is not a marriage proposal.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I know. I'm just observing the local architecture.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Please remember your vision board.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I did! I asked him for his name instead of his birth chart.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Progress!",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "His name is Daniel. He invited me for coffee.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Coffee. Not a wedding venue.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "Here We Go Again",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "So, how was coffee with Daniel?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Lovely! He was kind, funny, and actually asked me questions.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "That's promising.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Then my ex walked into the cafe.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Of course he did.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He said, Sophie, can we talk?",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "And what did you say?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I said, no thank you. I'm having a nice day.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie! I'm proud of you.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "But Daniel just texted. He has a surprise for me tomorrow.",
+        "style": "Dramatic",
+        "intensity": 5
+      },
+      {
+        "character": "Olivia",
+        "text": "Oh boy. Here we go again.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  }
+]

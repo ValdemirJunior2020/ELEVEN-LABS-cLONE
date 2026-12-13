@@ -1,0 +1,61 @@
+const el = id => document.getElementById(id);
+let catalog = [];
+let busy = false;
+function selectEpisode() {
+  const ep = catalog[Number(el("episode-select").value)];
+  if (!ep) return;
+  el("episode-number").value = ep.number;
+  el("episode-title").value = ep.title;
+  el("episode-script").value = ep.lines.map(l => l.character + ": " + l.text).join("\n");
+}
+async function init() {
+  const res = await fetch("/api/episodes");
+  if (!res.ok) throw Error("Restart Voice Studio to load Episode Studio.");
+  const data = await res.json();
+  catalog = data.episodes;
+  el("episode-path").value = data.game_path;
+  for (const [i, ep] of catalog.entries()) {
+    const option = document.createElement("option");
+    option.value = i;
+    option.textContent = ep.number + " — " + ep.title;
+    el("episode-select").append(option);
+  }
+  el("episode-select").value = "1";
+  selectEpisode();
+}
+function edited() {
+  return {number:Number(el("episode-number").value), title:el("episode-title").value,
+    lines:el("episode-script").value.split(/\r?\n/).filter(s=>s.trim()).map(s=>{
+      const m=s.match(/^(Olivia|Sophie):\s*(.+)$/i);
+      if(!m) throw Error("Each line must start with Olivia: or Sophie:");
+      const sophie=m[1].toLowerCase()==="sophie";
+      return {character:sophie?"Sophie":"Olivia",text:m[2],style:sophie?"Dramatic":"Comedy",intensity:sophie?5:3};
+    })};
+}
+async function run(all) {
+  if(busy)return;
+  busy=true;
+  const buttons=[el("episode-render"),el("season-render")];
+  buttons.forEach(b=>b.disabled=true);
+  const status=el("episode-status");
+  const started=Date.now();
+  const timer=setInterval(()=>status.textContent="Generating on local GPU… "+Math.floor((Date.now()-started)/1000)+" seconds. Keep Studio open.",1000);
+  try {
+    const episodes=all?catalog:[edited()];
+    let generated=0, skipped=0;
+    for(const ep of episodes) {
+      status.textContent="Rendering episode "+ep.number+" — "+ep.title;
+      const res=await fetch("/api/episodes/render",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({episodes:[ep],game_path:el("episode-path").value})});
+      const data=await res.json();
+      if(!res.ok)throw Error(typeof data.detail==="string"?data.detail:JSON.stringify(data.detail));
+      generated+=data.files.filter(f=>f.status==="generated").length;
+      skipped+=data.files.filter(f=>f.status==="skipped").length;
+    }
+    status.textContent="Complete: "+generated+" generated, "+skipped+" existing WAVs preserved. Saved directly to game.";
+  }catch(e){status.textContent=e.message;}
+  finally{clearInterval(timer);busy=false;buttons.forEach(b=>b.disabled=false);}
+}
+el("episode-select").addEventListener("change",selectEpisode);
+el("episode-render").addEventListener("click",()=>run(false));
+el("season-render").addEventListener("click",()=>run(true));
+init().catch(e=>el("episode-status").textContent=e.message);
