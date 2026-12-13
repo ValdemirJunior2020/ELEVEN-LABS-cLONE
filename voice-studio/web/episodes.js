@@ -35,13 +35,13 @@ function edited() {
 async function run(all) {
   if(busy)return;
   busy=true;
-  const buttons=[el("episode-render"),el("season-render")];
+  const buttons=[el("episode-render"),el("season-render"),el("season-two-render")];
   buttons.forEach(b=>b.disabled=true);
   const status=el("episode-status");
   const started=Date.now();
   const timer=setInterval(()=>status.textContent="Generating on local GPU… "+Math.floor((Date.now()-started)/1000)+" seconds. Keep Studio open.",1000);
   try {
-    const episodes=all?catalog:[edited()];
+    const episodes=all==="season2"?catalog.filter(ep=>ep.number>=11&&ep.number<=20):all?catalog:[edited()];
     let generated=0, skipped=0;
     for(const ep of episodes) {
       status.textContent="Rendering episode "+ep.number+" — "+ep.title;
@@ -58,4 +58,5 @@ async function run(all) {
 el("episode-select").addEventListener("change",selectEpisode);
 el("episode-render").addEventListener("click",()=>run(false));
 el("season-render").addEventListener("click",()=>run(true));
+el("season-two-render").addEventListener("click",()=>run("season2"));
 init().catch(e=>el("episode-status").textContent=e.message);

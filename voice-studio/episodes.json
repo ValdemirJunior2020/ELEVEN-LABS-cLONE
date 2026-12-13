@@ -718,5 +718,725 @@
         "intensity": 3
       }
     ]
+  },
+  {
+    "number": 11,
+    "title": "The Envelope at Midnight",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "So what was Daniel's surprise?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He gave me tickets to a charity gala at the old Ashford Hotel. But someone slipped an envelope under my door tonight.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "What was inside?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "A photograph of Daniel standing beside a woman outside that hotel. The date was yesterday.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Maybe she's a colleague. Was there a message?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. It said, Ask him about room 307.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie, don't go investigating alone. Ask Daniel directly.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I called him. He said the photograph must be a mistake, then he went very quiet.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's unsettling. Keep the envelope and stay somewhere you feel comfortable.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Olivia, there's something written on the back. It's my full name.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Someone knew exactly who they were sending it to.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Room 307",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Did Daniel explain the picture?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He said the woman was his sister, Clara. She organizes the gala.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That sounds easy enough to confirm.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "But the hotel receptionist said room 307 has been closed for renovations for months.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Then why would someone send you that number?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I don't know. Daniel asked me to bring the envelope to the gala.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Keep a copy and don't feel pressured to go.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I asked Clara about it. She seemed genuinely frightened.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "What did she say?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She said, Sophie, please forget that room number. Then she hung up.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "I think there's more going on than a bad date.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "The Missing Necklace",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Sophie, are you somewhere safe?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I'm at home. Clara called back. A valuable necklace disappeared from last year's charity auction.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Was room 307 involved?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Apparently that was where the auction organizers stored the donations.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "So the photograph might have something to do with the necklace.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "There's more. The hotel manager claimed Daniel had taken it, but nobody could prove anything.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Ask Clara why she trusts him.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She says he was helping her count the donations when it happened.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Then someone else had access to that room.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Clara sent me the old guest list. Olivia, my ex was there.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That is a coincidence I would very much like explained.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "A Familiar Name",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Tell me you didn't call your ex.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I did. But I was calm. Professional, even.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "And what did he say about the gala?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He said he worked there for a few weeks. He also said Daniel was dangerous.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Did he give you any actual evidence?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "No. He just kept telling me not to trust him.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's not evidence. And you don't owe either man your trust.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Then I asked why my name was on the envelope.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "What happened?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He said, I told them you'd recognize the photograph. Then he went silent.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie, we need to stop guessing and get the facts.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "The Woman in the Blue Dress",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Have you spoken to Clara again?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. We met for coffee in public. She brought a second picture.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "What did it show?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "A woman in a blue dress carrying a jewelry case on the night the necklace vanished.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Could Clara identify her?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She said it was Evelyn, the hotel's former events manager.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Can we ask Evelyn what happened?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She's speaking at the gala tomorrow. Clara says she's never been able to get a straight answer.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "If you go, stick with Clara and talk somewhere public.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Agreed. But Olivia, Evelyn is also the woman in yesterday's photograph. Clara wasn't in that picture at all.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Then Daniel has some explaining to do.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "The Gala",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "How did the gala go?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I went with Clara. Daniel finally admitted he'd been meeting Evelyn about the missing donation.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Why did he lie about the photograph?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He was embarrassed that the old accusation might ruin his reputation.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That doesn't excuse lying to you.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I told him exactly that. Then Evelyn interrupted us and asked for a private word.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Did you stay with Clara?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. We talked in the lobby. Evelyn said the necklace had never actually left the hotel.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "What did she mean?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She said the charity records had been altered. Then she handed Clara a key in a sealed bag.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "This sounds like something the charity board should handle.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "title": "The Key in the Bag",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Did Clara hand the key over?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. The charity chair took it and arranged for hotel security to inspect the old storage room.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Good. Let them handle the investigation.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "They found an empty jewelry case and a receipt for a replacement necklace.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "A replacement? So somebody may have covered up the original disappearance.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Exactly. Evelyn says she kept the receipt because she suspected something was wrong.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "And why was your ex involved?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He helped photograph auction items. He had a copy of the original inventory.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Maybe he knows who ordered the replacement.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He just sent me a message. It says, I can prove Daniel didn't take it.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Ask him to send the evidence to the charity chair.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "title": "The Wrong Suspect",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Did your ex send the evidence?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. It was a dated invoice showing the hotel manager authorized the replacement before the auction even ended.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That points away from Daniel.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The charity board is reviewing it. Daniel apologized again for not telling me the truth.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "And how do you feel about him now?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Relieved, but still hurt. I don't want a relationship built on secrets.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's a reasonable boundary.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I told him I need some time. Clara offered to take me home.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Sounds like a good friend.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Then Evelyn called. She said the missing necklace was insured for far more than its value.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "The board needs to know that too. This may be bigger than a missing donation.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "title": "The Last Confession",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "What did the board discover?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The hotel manager admitted he arranged the fake theft to claim the insurance money. The board contacted the authorities.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "So the necklace wasn't stolen by Daniel?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "No. It was recovered from a storage facility. Evelyn had suspected the manager for months.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "I'm glad you let the people responsible handle it.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "My ex admitted he sent the envelope because he wanted to scare me away from Daniel.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's manipulative. You deserve an apology, not another explanation.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He apologized. I told him I won't be seeing him again.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "And Daniel?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I said we can start over as friends, if he's willing to be honest.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's the wisest thing you've said all season.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "title": "The Second Envelope",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Finally, a peaceful evening. What are you doing?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Making tea. No dates, no galas, no mysterious hotel rooms.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "I'm proud of you. I might actually get a full night's sleep.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Wait. Someone just delivered a package.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Were you expecting anything?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "No. It's from Clara. She says the charity wanted to thank me for helping.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's sweet. What's inside?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "A little silver charm shaped like a key. And a handwritten note.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "What does the note say?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "It says, The necklace was only the beginning. Meet me for breakfast. I have a story you'll never believe.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie, please let me finish my coffee before season three begins.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
   }
 ]
