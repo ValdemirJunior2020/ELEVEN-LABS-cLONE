@@ -91,7 +91,15 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
     def render_cooking(batch: GardenBatch):
         return render_voice_pack(batch, "cooking_voices.json")
 
-    def render_voice_pack(batch: GardenBatch, filename: str):
+    @app.get("/api/victoria")
+    def victoria_catalog():
+        return {"lines": json.loads(Path(__file__).with_name("victoria_voices.json").read_text(encoding="utf-8"))}
+
+    @app.post("/api/victoria/render")
+    def render_victoria(batch: VictoriaBatch):
+        return render_voice_pack(batch, "victoria_voices.json", victoria=True)
+
+    def render_voice_pack(batch: GardenBatch, filename: str, victoria: bool = False):
         root = Path(batch.game_path).expanduser().resolve()
         if not (root / "project.godot").is_file():
             raise HTTPException(400, "Choose the game folder containing project.godot.")
@@ -100,18 +108,21 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
         results = []
         try:
             engine.device()
-            folder = root / "audio" / "olivia"
-            folder.mkdir(parents=True, exist_ok=True)
-            for line in json.loads(Path(__file__).with_name(filename).read_text(encoding="utf-8")):
+            lines = json.loads(Path(__file__).with_name(filename).read_text(encoding="utf-8"))
+            if victoria:
+                lines = [line for line in lines if line["id"] in batch.ids]
+            for line in lines:
+                folder = root / "audio" / "victoria" / line["category"] if victoria else root / "audio" / "olivia"
+                folder.mkdir(parents=True, exist_ok=True)
                 target = folder / (line["id"] + ".wav")
                 if target.exists():
                     if not valid_wav(target):
                         raise RuntimeError(f"Invalid existing WAV: {target}")
                     results.append({"file": str(target), "status": "skipped"})
                     continue
-                request = SpeechRequest(text=line["text"], speaker="Sohee", language="English",
-                    style="Comedy", intensity=3, pace="Natural",
-                    direction="Warm playful Olivia, subtle comedic timing, natural conversational delivery. No narrator.")
+                request = SpeechRequest(text=line["text"], speaker="Vivian" if victoria else "Sohee", language="English",
+                    style=line.get("style", "Comedy") if victoria else "Comedy", intensity=3, pace="Natural",
+                    direction="Victoria: poised, warm, elegant, confident, dry wit, natural English delivery, subtle pauses, no exaggerated accent, no narrator." if victoria else "Warm playful Olivia, subtle comedic timing, natural conversational delivery. No narrator.")
                 audio = render_wav(engine, request)
                 with tempfile.NamedTemporaryFile(dir=folder, suffix=".part", delete=False) as temp:
                     temp.write(audio)
@@ -134,3 +145,6 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
 
 class GardenBatch(BaseModel):
     game_path: str = Field(max_length=1024)
+
+class VictoriaBatch(GardenBatch):
+    ids: list[str] = Field(min_length=1, max_length=10)

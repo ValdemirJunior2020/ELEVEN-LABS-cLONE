@@ -35,12 +35,30 @@ function edited() {
 async function run(all) {
   if(busy)return;
   busy=true;
-  const buttons=[el("episode-render"),el("season-render"),el("season-two-render"),el("season-three-render"),el("garden-render"),el("cooking-render")];
+  const buttons=[el("episode-render"),el("season-render"),el("season-two-render"),el("season-three-render"),el("garden-render"),el("cooking-render"),el("victoria-preview"),el("victoria-render")];
   buttons.forEach(b=>b.disabled=true);
   const status=el("episode-status");
   const started=Date.now();
   const timer=setInterval(()=>status.textContent="Generating on local GPU… "+Math.floor((Date.now()-started)/1000)+" seconds. Keep Studio open.",1000);
   try {
+    if(all==="victoria" || all==="victoria-preview") {
+      clearInterval(timer);
+      const res=await fetch("/api/victoria");
+      if(!res.ok)throw Error("Restart Studio to load Victoria.");
+      const data=await res.json();
+      const lines=all==="victoria-preview"?data.lines.filter(l=>["welcome","life_wake_angry","garden_tea_1"].includes(l.id)):data.lines;
+      let generated=0, skipped=0;
+      for(let i=0;i<lines.length;i+=5){
+        status.textContent="Victoria: "+i+" / "+lines.length+" processed. Rendering on local GPU…";
+        const response=await fetch("/api/victoria/render",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({game_path:el("episode-path").value,ids:lines.slice(i,i+5).map(l=>l.id)})});
+        const result=await response.json();
+        if(!response.ok)throw Error(typeof result.detail==="string"?result.detail:JSON.stringify(result.detail));
+        generated+=result.files.filter(f=>f.status==="generated").length;
+        skipped+=result.files.filter(f=>f.status==="skipped").length;
+      }
+      status.textContent="Victoria complete: "+generated+" generated, "+skipped+" preserved. Saved directly to game.";
+      return;
+    }
     if(all==="garden" || all==="cooking") {
       const res=await fetch("/api/"+all+"/render",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({game_path:el("episode-path").value})});
       const data=await res.json();
@@ -69,4 +87,6 @@ el("season-two-render").addEventListener("click",()=>run("season2"));
 el("season-three-render").addEventListener("click",()=>run("season3"));
 el("garden-render").addEventListener("click",()=>run("garden"));
 el("cooking-render").addEventListener("click",()=>run("cooking"));
+el("victoria-preview").addEventListener("click",()=>run("victoria-preview"));
+el("victoria-render").addEventListener("click",()=>run("victoria"));
 init().catch(e=>el("episode-status").textContent=e.message);

@@ -1,0 +1,824 @@
+[
+  {
+    "category": "core",
+    "id": "welcome",
+    "text": "Welcome, darling. Make yourself comfortable. Elegance is a state of mind.",
+    "style": "Conversational"
+  },
+  {
+    "category": "core",
+    "id": "good_morning",
+    "text": "Good morning. A beautiful day deserves a beautiful beginning.",
+    "style": "Conversational"
+  },
+  {
+    "category": "core",
+    "id": "good_evening",
+    "text": "And now, my favorite appointment: a peaceful evening.",
+    "style": "Conversational"
+  },
+  {
+    "category": "core",
+    "id": "happy",
+    "text": "Everything is going rather beautifully today.",
+    "style": "Conversational"
+  },
+  {
+    "category": "core",
+    "id": "sad",
+    "text": "Not every day needs to sparkle. A little kindness will do.",
+    "style": "Conversational"
+  },
+  {
+    "category": "core",
+    "id": "annoyed",
+    "text": "I am maintaining my composure. It is a full time occupation.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "core",
+    "id": "bored",
+    "text": "Darling, even the clock looks bored.",
+    "style": "Conversational"
+  },
+  {
+    "category": "core",
+    "id": "tired",
+    "text": "My enthusiasm has officially clocked out.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_wake",
+    "text": "Good morning, sunshine. We have standards to maintain.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_wake_angry",
+    "text": "Excuse me? Beauty sleep is not a suggestion!",
+    "style": "Dramatic"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_alarm",
+    "text": "That alarm has absolutely no manners.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_phone",
+    "text": "Let's see who has decided to interrupt my serenity.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_curtains",
+    "text": "Natural light. The most flattering accessory in this house.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_bed",
+    "text": "A well made bed is a love letter to your future self.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_dress",
+    "text": "Getting dressed is my favorite form of self expression.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_pajamas",
+    "text": "Silk pajamas. Because comfort should never look apologetic.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_nap",
+    "text": "A little rest is a very sensible investment.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bedroom",
+    "id": "life_sleep",
+    "text": "Good night, darling. Tomorrow can wait.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "pee_start",
+    "text": "Excuse me for a moment. Even elegance has practical requirements.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "toilet_start",
+    "text": "Privacy, please. This is not a public performance.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "flush",
+    "text": "And that concludes this very private chapter.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "wash_hands",
+    "text": "Clean hands, immaculate manners.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_teeth_am",
+    "text": "A dazzling smile begins with discipline.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_teeth_pm",
+    "text": "One final polish before bed.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_face",
+    "text": "Fresh skin, fresh attitude.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_shower",
+    "text": "A warm shower fixes remarkably many things.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_bath",
+    "text": "A little spa treatment without the spa invoice.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_hair",
+    "text": "Every curl has a personality of its own.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_clean_bath",
+    "text": "A spotless bathroom is a luxury I can actually afford.",
+    "style": "Conversational"
+  },
+  {
+    "category": "bathroom",
+    "id": "breaking_glass_reaction",
+    "text": "Well. That was an expensive sounding mistake.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "coffee_start",
+    "text": "Coffee first. Decisions second. Civilization third.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "coffee_done",
+    "text": "Perfect. Now I am available for intelligent conversation.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "fridge_open",
+    "text": "Let's inspect my little collection of culinary possibilities.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "check_groceries",
+    "text": "My refrigerator is giving minimalist chic. Perhaps too minimalist.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "shop_open",
+    "text": "Essentials only. Please remind me of that in five minutes.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "microwave_start",
+    "text": "Dinner at the touch of a button. Modern elegance.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "microwave_done",
+    "text": "Ah, the sound of convenience.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "water_on",
+    "text": "Let's make this kitchen sparkle.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "wash_mug",
+    "text": "A clean cup deserves excellent coffee.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "croissant_start",
+    "text": "A buttery croissant is practically a love language.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "croissant_done",
+    "text": "Magnificent. Every crumb was worth it.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_water",
+    "text": "Hydration is the original beauty treatment.",
+    "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_dishes",
+    "text": "Apparently the dishes have not learned to wash themselves.",
+    "style": "Conversational"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_start_1",
+    "text": "Welcome to my kitchen. Today we are serving confidence with a side of vegetables.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_start_2",
+    "text": "Apron on. Standards high. Smoke alarm, please remain silent.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_start_3",
+    "text": "I shall follow the recipe. What a revolutionary concept.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_done_1",
+    "text": "Beautiful. It looks like something I would pay too much for.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_done_2",
+    "text": "A masterpiece, darling. Please admire the presentation.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_done_3",
+    "text": "Dinner is ready and the kitchen is still standing.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_burned_1",
+    "text": "Well, that is not roasted. That is a funeral.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_burned_2",
+    "text": "I asked for golden brown, not midnight black.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_burned_3",
+    "text": "An avant garde culinary installation. Completely inedible.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_eat_1",
+    "text": "Exquisite. Compliments to the exceptionally modest chef.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_eat_2",
+    "text": "Delicious. I might even invite myself back.",
+    "style": "Comedy"
+  },
+  {
+    "category": "cooking",
+    "id": "cook_eat_3",
+    "text": "This is the sort of luxury I can endorse.",
+    "style": "Comedy"
+  },
+  {
+    "category": "living_room",
+    "id": "life_tv",
+    "text": "Let's enjoy a little drama that does not involve me.",
+    "style": "Conversational"
+  },
+  {
+    "category": "living_room",
+    "id": "life_music",
+    "text": "A little jazz makes everything feel intentional.",
+    "style": "Conversational"
+  },
+  {
+    "category": "living_room",
+    "id": "life_read",
+    "text": "A good book and a quiet room. Absolutely priceless.",
+    "style": "Conversational"
+  },
+  {
+    "category": "living_room",
+    "id": "life_games",
+    "text": "I am elegant, not uncompetitive.",
+    "style": "Conversational"
+  },
+  {
+    "category": "living_room",
+    "id": "life_social",
+    "text": "Five minutes on my phone. Famous last words.",
+    "style": "Conversational"
+  },
+  {
+    "category": "living_room",
+    "id": "life_friend",
+    "text": "Time for a proper conversation with a friend.",
+    "style": "Conversational"
+  },
+  {
+    "category": "living_room",
+    "id": "life_relax",
+    "text": "This sofa understands me on a profound level.",
+    "style": "Conversational"
+  },
+  {
+    "category": "laundry",
+    "id": "laundry_load",
+    "text": "Even designer clothes have a date with the washing machine.",
+    "style": "Conversational"
+  },
+  {
+    "category": "laundry",
+    "id": "laundry_wash",
+    "text": "Please behave in there. Nothing needs to shrink today.",
+    "style": "Conversational"
+  },
+  {
+    "category": "laundry",
+    "id": "laundry_dry",
+    "text": "The dryer is doing more work than I am.",
+    "style": "Conversational"
+  },
+  {
+    "category": "laundry",
+    "id": "laundry_fold",
+    "text": "A little folding, a little order, a great deal of satisfaction.",
+    "style": "Conversational"
+  },
+  {
+    "category": "garden",
+    "id": "garden_enter_1",
+    "text": "Welcome to my garden. Nature has impeccable taste.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_enter_2",
+    "text": "Fresh air and flowers. No reservation required.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_enter_3",
+    "text": "Even my roses understand the importance of presentation.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_water_1",
+    "text": "Drink up, darling. Moisturizing is essential.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_water_2",
+    "text": "My plants have a better skincare routine than most people.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_water_3",
+    "text": "Water today, elegance tomorrow.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_dry_1",
+    "text": "Already watered. We are cultivating roses, not a lake.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_dry_2",
+    "text": "Nothing thirsty here. How civilized.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_dry_3",
+    "text": "Let us not drown the merchandise.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_harvest_1",
+    "text": "Behold, my very own luxury produce collection.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_harvest_2",
+    "text": "Farm fresh and beautifully presented. Naturally.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_harvest_3",
+    "text": "My garden has excellent return on investment.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_unripe_1",
+    "text": "Not ready yet. Quality cannot be rushed.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_unripe_2",
+    "text": "These tomatoes are taking their sweet time.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_unripe_3",
+    "text": "Patience, darling. Apparently vegetables have boundaries.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_tea_1",
+    "text": "Tea in the garden. My definition of a board meeting.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_tea_2",
+    "text": "A cup of tea and absolutely no deadlines.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_tea_3",
+    "text": "This is what I call a well appointed afternoon.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_tea_done_1",
+    "text": "One tea break? How terribly restrictive.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_tea_done_2",
+    "text": "My teacup will see me tomorrow.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_tea_done_3",
+    "text": "Very well. I shall practice restraint.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_shop_1",
+    "text": "Seeds, Victoria. Not an entire botanical estate.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_shop_2",
+    "text": "A garden center is a dangerous place for a woman with taste.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_shop_3",
+    "text": "I am here for essentials. That is my official statement.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_plant_1",
+    "text": "Welcome to the estate, little seed.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_plant_2",
+    "text": "Consider this your formal invitation to flourish.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_plant_3",
+    "text": "Grow well. I have very ambitious plans for you.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_sell_1",
+    "text": "Fresh produce, excellent margins. How delightful.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_sell_2",
+    "text": "My roses may be romantic, but my tomatoes mean business.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_sell_3",
+    "text": "A little garden income. Elegance meets economics.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_keep_1",
+    "text": "Straight to the kitchen. Freshness is non negotiable.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_keep_2",
+    "text": "My dinner now has a rather impressive provenance.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "garden_keep_3",
+    "text": "From my garden to my plate. Perfect.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "office_emails",
+    "text": "Let's answer these emails before they multiply.",
+    "style": "Conversational"
+  },
+  {
+    "category": "office",
+    "id": "office_project",
+    "text": "A new interior design project. Finally, something beautiful to do.",
+    "style": "Conversational"
+  },
+  {
+    "category": "office",
+    "id": "office_meeting",
+    "text": "Professional, polished, and preferably on mute when necessary.",
+    "style": "Conversational"
+  },
+  {
+    "category": "office",
+    "id": "office_finish",
+    "text": "Another project delivered. Taste pays the bills, darling.",
+    "style": "Conversational"
+  },
+  {
+    "category": "shopping",
+    "id": "upgrade_purchased",
+    "text": "An excellent acquisition. This house is becoming rather fabulous.",
+    "style": "Conversational"
+  },
+  {
+    "category": "shopping",
+    "id": "shopping_broke",
+    "text": "My taste is luxurious. My budget is exercising restraint.",
+    "style": "Conversational"
+  },
+  {
+    "category": "shopping",
+    "id": "shopping_enter",
+    "text": "Let's shop with intention. And perhaps a little enthusiasm.",
+    "style": "Conversational"
+  },
+  {
+    "category": "shopping",
+    "id": "shopping_owned",
+    "text": "Already mine. Excellent taste confirmed.",
+    "style": "Conversational"
+  },
+  {
+    "category": "wardrobe",
+    "id": "wardrobe_enter",
+    "text": "Welcome to my wardrobe. Every occasion deserves a little elegance.",
+    "style": "Conversational"
+  },
+  {
+    "category": "wardrobe",
+    "id": "wardrobe_try",
+    "text": "Let us see how this looks. The mirror has the final vote.",
+    "style": "Conversational"
+  },
+  {
+    "category": "wardrobe",
+    "id": "wardrobe_buy",
+    "text": "A timeless addition, darling.",
+    "style": "Conversational"
+  },
+  {
+    "category": "wardrobe",
+    "id": "wardrobe_change",
+    "text": "Now that is a look worth leaving the house for.",
+    "style": "Conversational"
+  },
+  {
+    "category": "missions",
+    "id": "mission_complete",
+    "text": "All finished. Efficiency looks rather good on me.",
+    "style": "Conversational"
+  },
+  {
+    "category": "missions",
+    "id": "mission_ready",
+    "text": "A little organization makes life so much more graceful.",
+    "style": "Conversational"
+  },
+  {
+    "category": "missions",
+    "id": "mission_claim",
+    "text": "A well earned reward. Absolutely delightful.",
+    "style": "Conversational"
+  },
+  {
+    "category": "friendship",
+    "id": "friend_greeting",
+    "text": "Darling! Tell me everything. Preferably the interesting parts.",
+    "style": "Conversational"
+  },
+  {
+    "category": "friendship",
+    "id": "friend_goodbye",
+    "text": "That was lovely. Do call again soon.",
+    "style": "Conversational"
+  },
+  {
+    "category": "friendship",
+    "id": "friend_surprise",
+    "text": "Oh! Now that is a story I did not see coming.",
+    "style": "Conversational"
+  },
+  {
+    "category": "notifications",
+    "id": "notif_sleep_time",
+    "text": "It is time to wind down, darling.",
+    "style": "Conversational"
+  },
+  {
+    "category": "notifications",
+    "id": "notif_wake_time",
+    "text": "Good morning. Your beautiful day awaits.",
+    "style": "Conversational"
+  },
+  {
+    "category": "notifications",
+    "id": "notif_work_time",
+    "text": "Time to create something extraordinary.",
+    "style": "Conversational"
+  },
+  {
+    "category": "notifications",
+    "id": "notif_garden",
+    "text": "Your garden would appreciate a little attention.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_hunger",
+    "text": "I need something delicious, and preferably soon.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_thirst",
+    "text": "A glass of water would be rather wonderful.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_bladder",
+    "text": "I need the bathroom, darling. Immediately.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_bowel",
+    "text": "A moment of privacy would be greatly appreciated.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_energy",
+    "text": "My energy is running on the fumes of good intentions.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_hygiene",
+    "text": "A shower is becoming an excellent idea.",
+    "style": "Conversational"
+  },
+  {
+    "category": "needs",
+    "id": "need_stress",
+    "text": "A quiet moment, please. Even I have limits.",
+    "style": "Conversational"
+  },
+  {
+    "category": "events",
+    "id": "event_toast",
+    "text": "That toast has gone beyond toasted. It has become historical evidence.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "events",
+    "id": "event_spider",
+    "text": "That spider has not paid rent. Kindly arrange its departure.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "events",
+    "id": "event_coffee",
+    "text": "A coffee malfunction? Darling, this is a household emergency.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "events",
+    "id": "event_package",
+    "text": "A delivery? I hope past Victoria made sensible decisions.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "events",
+    "id": "event_flood",
+    "text": "Oh dear. Indoor water features were not part of the design.",
+    "style": "Dramatic"
+  },
+  {
+    "category": "reactions",
+    "id": "reaction_good",
+    "text": "Absolutely splendid.",
+    "style": "Conversational"
+  },
+  {
+    "category": "reactions",
+    "id": "reaction_bad",
+    "text": "Well, that was less than ideal.",
+    "style": "Conversational"
+  },
+  {
+    "category": "reactions",
+    "id": "reaction_funny",
+    "text": "Darling, you cannot make this up.",
+    "style": "Comedy"
+  },
+  {
+    "category": "reactions",
+    "id": "reaction_luxury",
+    "text": "Now that is what I call living.",
+    "style": "Conversational"
+  }
+]
