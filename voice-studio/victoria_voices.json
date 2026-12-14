@@ -820,5 +820,311 @@
     "id": "reaction_luxury",
     "text": "Now that is what I call living.",
     "style": "Conversational"
+  },
+  {
+    "category": "kitchen",
+    "id": "coffee_drink",
+    "text": "That is a proper coffee. My personality has officially arrived.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "mug_deposit",
+    "text": "Into the sink you go. Even porcelain needs a little discipline.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "water_off",
+    "text": "And off. We are luxurious, not wasteful.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "mug_clean",
+    "text": "Spotless. I could almost put it on display.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "microwave_open",
+    "text": "Let's see what our little mechanical chef can accomplish.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "microwave_close",
+    "text": "Doors closed. No pressure, darling.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "food_remove",
+    "text": "Dinner is served, with absolutely no Michelin inspector present.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "food_insert",
+    "text": "In you go. Please emerge looking expensive.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "fridge_close",
+    "text": "Nothing else in there is going to improve by staring at it.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "shop_purchase",
+    "text": "A sensible purchase. How unusually responsible of me.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_coffee",
+    "text": "Coffee first. Civilization second.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_breakfast_prep",
+    "text": "Breakfast should look as lovely as it tastes. No exceptions.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_breakfast_eat",
+    "text": "Delicious. I might even forgive the early morning.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_fridge",
+    "text": "A refrigerator full of possibilities, and somehow nothing to eat.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_groceries",
+    "text": "A little grocery shopping. I promise not to buy the entire aisle.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_put_away",
+    "text": "Everything has its place. Even the lettuce.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_trash",
+    "text": "Out with the rubbish. It is not part of the decor.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_dinner_prep",
+    "text": "Tonight's menu: elegance, with a small chance of smoke.",
+    "style": "Comedy"
+  },
+  {
+    "category": "kitchen",
+    "id": "life_dinner_eat",
+    "text": "A rather wonderful dinner, if I do say so myself.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "brush_teeth",
+    "text": "A dazzling smile takes maintenance, darling.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "wash_face",
+    "text": "Fresh face. Fresh perspective. Same excellent standards.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "shower_start",
+    "text": "A shower, and absolutely no interruptions, please.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "shower_done",
+    "text": "Refreshed, fabulous, and ready to tolerate the world.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "bath_start",
+    "text": "A little spa moment. The appointment is with myself.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "bath_done",
+    "text": "I could get used to this level of serenity.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "hair",
+    "text": "These curls have their own executive committee.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "clean_bath",
+    "text": "A spotless bathroom is a luxury I refuse to negotiate.",
+    "style": "Comedy"
+  },
+  {
+    "category": "bathroom",
+    "id": "life_toilet",
+    "text": "Even elegance has its practical moments.",
+    "style": "Comedy"
+  },
+  {
+    "category": "needs",
+    "id": "care_snack",
+    "text": "Just a little bite. A woman cannot run on compliments alone.",
+    "style": "Comedy"
+  },
+  {
+    "category": "needs",
+    "id": "care_rest",
+    "text": "A brief pause. Even perfection requires maintenance.",
+    "style": "Comedy"
+  },
+  {
+    "category": "needs",
+    "id": "care_hygiene",
+    "text": "A little freshening up never hurt anyone's reputation.",
+    "style": "Comedy"
+  },
+  {
+    "category": "needs",
+    "id": "care_relax",
+    "text": "My schedule has an opening for absolutely nothing.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_bank",
+    "text": "Let's see whether my bank account shares my taste.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_emails",
+    "text": "The inbox is a fascinating collection of other people's emergencies.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_commute",
+    "text": "Off to work. May the traffic appreciate good manners.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_work",
+    "text": "Design is ninety percent taste and ten percent explaining taste.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_break",
+    "text": "A coffee break is an essential business expense. Emotionally, at least.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_lunch",
+    "text": "Lunch. Finally, a meeting I actually look forward to.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_coworkers",
+    "text": "A little professional conversation, with a generous helping of diplomacy.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_finish",
+    "text": "Finished. I shall now invoice the universe for my patience.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_return",
+    "text": "Home, where the furniture understands me.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_bills",
+    "text": "Bills paid. Not glamorous, but deeply satisfying.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_shopping",
+    "text": "I am merely browsing. Famous last words.",
+    "style": "Comedy"
+  },
+  {
+    "category": "office",
+    "id": "life_study",
+    "text": "There is always room for improvement, even here.",
+    "style": "Comedy"
+  },
+  {
+    "category": "living_room",
+    "id": "life_vacuum",
+    "text": "This floor is about to experience a personal transformation.",
+    "style": "Comedy"
+  },
+  {
+    "category": "living_room",
+    "id": "life_book",
+    "text": "A good book, a comfortable chair, and no unnecessary opinions.",
+    "style": "Comedy"
+  },
+  {
+    "category": "living_room",
+    "id": "life_social_media",
+    "text": "Everyone online seems to be on holiday. Fascinating.",
+    "style": "Comedy"
+  },
+  {
+    "category": "laundry",
+    "id": "life_laundry",
+    "text": "Laundry. The least glamorous chapter of a glamorous life.",
+    "style": "Comedy"
+  },
+  {
+    "category": "laundry",
+    "id": "life_fold",
+    "text": "A perfectly folded towel is a small victory for civilization.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "life_plants",
+    "text": "Good morning, my leafy little investment portfolio.",
+    "style": "Comedy"
+  },
+  {
+    "category": "garden",
+    "id": "life_exercise",
+    "text": "A little exercise. My shoes did not sign up for this.",
+    "style": "Comedy"
   }
 ]
