@@ -82,3 +82,48 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
             raise HTTPException(503, f"{exc}. Completed WAV files are preserved; retry skips them.") from exc
         finally:
             engine.lock.release()
+
+    @app.post("/api/garden/render")
+    def render_garden(batch: GardenBatch):
+        root = Path(batch.game_path).expanduser().resolve()
+        if not (root / "project.godot").is_file():
+            raise HTTPException(400, "Choose the game folder containing project.godot.")
+        if not engine.lock.acquire(blocking=False):
+            raise HTTPException(409, "Another recording is rendering.")
+        results = []
+        try:
+            engine.device()
+            folder = root / "audio" / "olivia"
+            folder.mkdir(parents=True, exist_ok=True)
+            for line in json.loads(Path(__file__).with_name("garden_voices.json").read_text(encoding="utf-8")):
+                target = folder / (line["id"] + ".wav")
+                if target.exists():
+                    if not valid_wav(target):
+                        raise RuntimeError(f"Invalid existing WAV: {target}")
+                    results.append({"file": str(target), "status": "skipped"})
+                    continue
+                request = SpeechRequest(text=line["text"], speaker="Sohee", language="English",
+                    style="Comedy", intensity=3, pace="Natural",
+                    direction="Warm playful Olivia, subtle comedic timing, natural conversational delivery. No narrator.")
+                audio = render_wav(engine, request)
+                with tempfile.NamedTemporaryFile(dir=folder, suffix=".part", delete=False) as temp:
+                    temp.write(audio)
+                    staged = Path(temp.name)
+                try:
+                    if not valid_wav(staged):
+                        raise RuntimeError("Generated WAV is invalid")
+                    if os.name == "nt":
+                        os.rename(staged, target)
+                    else:
+                        os.link(staged, target)
+                finally:
+                    staged.unlink(missing_ok=True)
+                results.append({"file": str(target), "status": "generated"})
+            return {"files": results}
+        except Exception as exc:
+            raise HTTPException(503, f"{exc}. Completed WAV files are preserved; retry skips them.") from exc
+        finally:
+            engine.lock.release()
+
+class GardenBatch(BaseModel):
+    game_path: str = Field(max_length=1024)

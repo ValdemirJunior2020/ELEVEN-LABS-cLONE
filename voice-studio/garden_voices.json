@@ -1,0 +1,134 @@
+[
+  {
+    "id": "garden_enter_1",
+    "text": "Welcome to my garden. Where the plants are thriving and my social life is questionable."
+  },
+  {
+    "id": "garden_enter_2",
+    "text": "Look at this place! Even the weeds have better interior design than I do."
+  },
+  {
+    "id": "garden_enter_3",
+    "text": "Ah, fresh air. My plants are the only friends who never ask for advice."
+  },
+  {
+    "id": "garden_water_1",
+    "text": "Drink up, little babies. Your water bill is officially my problem."
+  },
+  {
+    "id": "garden_water_2",
+    "text": "There you go. Please grow faster than my savings account."
+  },
+  {
+    "id": "garden_water_3",
+    "text": "I water you, I talk to you, and you still refuse to pay rent."
+  },
+  {
+    "id": "garden_dry_1",
+    "text": "Already watered today. This is a garden, not a swimming pool."
+  },
+  {
+    "id": "garden_dry_2",
+    "text": "Nothing needs water. Even my plants know when to stop drinking."
+  },
+  {
+    "id": "garden_dry_3",
+    "text": "No thirsty plants here. Perhaps I should water myself instead."
+  },
+  {
+    "id": "garden_harvest_1",
+    "text": "Look at my little harvest! Call me a farmer, but make it fashionable."
+  },
+  {
+    "id": "garden_harvest_2",
+    "text": "I grew food! Suddenly I feel qualified to open a very tiny supermarket."
+  },
+  {
+    "id": "garden_harvest_3",
+    "text": "These are organic, locally grown, and emotionally supported vegetables."
+  },
+  {
+    "id": "garden_unripe_1",
+    "text": "Not ready yet. Apparently vegetables don't respond to motivational speeches."
+  },
+  {
+    "id": "garden_unripe_2",
+    "text": "Come on, tomatoes. I can't put impatience in a salad."
+  },
+  {
+    "id": "garden_unripe_3",
+    "text": "Nothing ripe today. My plants are working on their own schedule."
+  },
+  {
+    "id": "garden_tea_1",
+    "text": "Tea, flowers, and absolutely nobody asking me to do anything. Luxury."
+  },
+  {
+    "id": "garden_tea_2",
+    "text": "Finally, a meeting with someone who understands me. My teacup."
+  },
+  {
+    "id": "garden_tea_3",
+    "text": "If anybody needs me, I'm in a very important meeting with a biscuit."
+  },
+  {
+    "id": "garden_tea_done_1",
+    "text": "One tea break a day? Who made these rules? My accountant?"
+  },
+  {
+    "id": "garden_tea_done_2",
+    "text": "My teacup and I have already had our appointment today."
+  },
+  {
+    "id": "garden_tea_done_3",
+    "text": "Tomorrow, darling. Even relaxation has a schedule apparently."
+  },
+  {
+    "id": "garden_shop_1",
+    "text": "I came for seeds. Please do not let me buy the entire garden center."
+  },
+  {
+    "id": "garden_shop_2",
+    "text": "Everything looks adorable. This is dangerous for my wallet."
+  },
+  {
+    "id": "garden_shop_3",
+    "text": "I am a responsible adult. I will buy plants instead of shoes."
+  },
+  {
+    "id": "garden_plant_1",
+    "text": "Welcome to the family, little seed. No pressure, but I expect greatness."
+  },
+  {
+    "id": "garden_plant_2",
+    "text": "I have planted my investment. Literally."
+  },
+  {
+    "id": "garden_plant_3",
+    "text": "Grow beautifully, darling. I have already imagined your entire future."
+  },
+  {
+    "id": "garden_sell_1",
+    "text": "Fresh produce for sale! My empire begins with a basket."
+  },
+  {
+    "id": "garden_sell_2",
+    "text": "Look at me making money without opening a single email."
+  },
+  {
+    "id": "garden_sell_3",
+    "text": "From dirt to dollars. I should put that on a business card."
+  },
+  {
+    "id": "garden_keep_1",
+    "text": "Straight to the fridge. Dinner is officially sponsored by my backyard."
+  },
+  {
+    "id": "garden_keep_2",
+    "text": "Farm to table? More like five steps to the refrigerator."
+  },
+  {
+    "id": "garden_keep_3",
+    "text": "I grew it, I picked it, and now I have absolutely no excuse to order takeout."
+  }
+]
