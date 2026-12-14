@@ -1438,5 +1438,725 @@
         "intensity": 3
       }
     ]
+  },
+  {
+    "number": 21,
+    "title": "The Silver Key",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "All right, Sophie. What did Clara tell you over breakfast?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The silver charm belonged to her grandmother, who once owned a little bookshop near the hotel.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's rather lovely. Where's the mystery?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Clara found a letter saying the shop was never supposed to be sold.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Was it sold against her grandmother's wishes?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Apparently. And the buyer was a company nobody in the family recognized.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "She should have the property records checked.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She already has. Olivia, the company dissolved twenty years ago.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Then somebody must have acquired the building afterward.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Exactly. And guess whose name is on the newest paperwork? Daniel's.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Oh, Daniel. You were doing so well.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "title": "The Bookshop That Vanished",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Did you ask Daniel about the property?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. He inherited a share from his father, but he says he's never collected any rent.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Then perhaps he can help Clara find out what happened.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He took us to the old address. It's a flower shop now.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Did the owner know anything?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She remembered Clara's grandmother. She even kept an old photograph of the bookshop.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That might help establish the history.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "There was a little girl in the photo holding the silver key charm.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Was that Clara?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "No. Clara says it's her aunt, Margaret. Nobody has heard from her for years.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Perhaps the missing person in this story isn't missing at all.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "title": "The Letter Never Sent",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Have you found Margaret?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Clara found a sealed letter addressed to her. It was tucked inside a cookbook.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Did Clara decide to open it?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She did. Her grandmother wrote that Margaret deserved half of the bookshop.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That sounds like something a solicitor should examine.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "There's also an apology. Apparently the sisters had a terrible argument.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Families can carry those hurts for decades.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Daniel says he'll help us locate Margaret through a legitimate tracing service.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Good. Let her choose whether she wants contact.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "But Olivia, the letter mentions a second document. A deed that nobody has seen.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Then the letter may be the beginning, not the answer.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "title": "The Sunday Visitor",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Any news from the tracing service?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Margaret agreed to meet Clara! She's coming to tea on Sunday.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's wonderful. How does Clara feel?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Terrified. She thinks Margaret might blame her for everything.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "She can listen without taking responsibility for the past.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I offered to bake a cake. It collapsed so badly I renamed it a pudding.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Finally, a crisis we can solve with custard.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Margaret arrived with a suitcase full of old photographs.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Did she know about the bookshop?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "She knew everything. And she said Daniel's father wasn't the villain Clara thought he was.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Now that's a story worth hearing.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "title": "The Forgotten Promise",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "What did Margaret reveal?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Daniel's father actually paid off the bookshop's debts when the family nearly lost everything.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "So his company may have bought it to help them?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes. He promised to return ownership once the debts were settled.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Was that agreement written down?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Margaret says it was. But someone told her it had been destroyed.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Who told her that?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "A former accountant named Mr. Vale. Clara remembers him visiting the house.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Let the solicitor contact him and review the records.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "There's one problem. Mr. Vale says he has no memory of that agreement.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Convenient memory, isn't it?",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "title": "The Photograph Behind the Frame",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "Did the solicitor uncover anything?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Not yet. But Margaret gave Clara an old framed photograph to keep.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "A family heirloom. That's sweet.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The frame was damaged, so Clara opened it to repair the backing.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "And there was something inside, wasn't there?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "A signed copy of the agreement! Her grandmother had hidden it behind the photograph.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That could be important. Keep the original safe and give the solicitor a copy.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Daniel was so relieved he nearly cried.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "I imagine he's tired of discovering family secrets.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "But Mr. Vale just requested a meeting with the solicitor. He says he has something to explain.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Good. It's time for facts, not rumors.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "title": "Mr. Vale's Secret",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "How did that meeting go?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Mr. Vale admitted he had misplaced the original agreement during a company closure.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Was it deliberate?",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He says no. He was afraid of losing his job, so he told everyone it had been destroyed.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's a serious mistake to conceal.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The solicitor is checking whether the surviving copy can establish the family's rights.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "I'm glad nobody is trying to settle this with threats.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Margaret cried when she heard. She thought her sister had betrayed her.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Sometimes the truth arrives painfully late.",
+        "style": "Conversational",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Clara asked if I would help organize a family reunion at the flower shop.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's a far better ending than another suspicious hotel room.",
+        "style": "Conversational",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "title": "The Grand Reopening",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "How are the reunion plans coming along?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The flower shop owner agreed to host a little literary evening! Books, flowers and cake.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Please tell me someone else is baking.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Olivia! My pudding was a masterpiece of structural failure.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "And what happened with the property?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "The families reached an agreement through their solicitors. They're sharing the ownership fairly.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's a lovely outcome.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Daniel offered to help fund a reading corner in honor of Clara's grandmother.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "He seems to be making better choices.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He also asked if I'd like to go on a proper date. No mysteries, just dinner.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Check whether his reservation includes a mysterious envelope.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "title": "A Date Without Drama",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "How was dinner with Daniel?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Perfect. We talked about books, travel, and absolutely no property disputes.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That sounds almost suspiciously normal.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He said he wanted to earn my trust, not rush me into anything.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's encouraging. Take your time.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Then I spilled soup on my dress and knocked over a bread basket.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "There she is. Our Sophie.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "He laughed, helped me clean up, and ordered another bowl.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "A reasonable response to a perfectly ordinary disaster.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I think I actually like him, Olivia. And it doesn't feel exhausting this time.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Good. You deserve a little peace.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "title": "The Invitation",
+    "lines": [
+      {
+        "character": "Olivia",
+        "text": "So, are we officially done with mysteries?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "Yes! Clara sent me a thank-you card. Margaret is staying with her for a few weeks.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That's wonderful news.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "And Daniel invited us all to a weekend at a beautiful country cottage.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "That sounds relaxing.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "It has a garden, a library, and a little lake. I checked. No numbered hotel rooms.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Excellent. Pack comfortable shoes and a good book.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "There's one more thing. The invitation says there's a surprise guest.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Sophie, a surprise doesn't automatically mean trouble.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Sophie",
+        "text": "I know. But the guest is someone you apparently know from your past. Clara won't tell me who.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Olivia",
+        "text": "Wait. MY past? Sophie, put that kettle on. We need to talk.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
   }
 ]
