@@ -85,6 +85,13 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
 
     @app.post("/api/garden/render")
     def render_garden(batch: GardenBatch):
+        return render_voice_pack(batch, "garden_voices.json")
+
+    @app.post("/api/cooking/render")
+    def render_cooking(batch: GardenBatch):
+        return render_voice_pack(batch, "cooking_voices.json")
+
+    def render_voice_pack(batch: GardenBatch, filename: str):
         root = Path(batch.game_path).expanduser().resolve()
         if not (root / "project.godot").is_file():
             raise HTTPException(400, "Choose the game folder containing project.godot.")
@@ -95,7 +102,7 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
             engine.device()
             folder = root / "audio" / "olivia"
             folder.mkdir(parents=True, exist_ok=True)
-            for line in json.loads(Path(__file__).with_name("garden_voices.json").read_text(encoding="utf-8")):
+            for line in json.loads(Path(__file__).with_name(filename).read_text(encoding="utf-8")):
                 target = folder / (line["id"] + ".wav")
                 if target.exists():
                     if not valid_wav(target):

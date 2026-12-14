@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cook_start_1",
+    "text": "Welcome to my cooking show. Today's special ingredient is confidence. Unfortunately, we're running low."
+  },
+  {
+    "id": "cook_start_2",
+    "text": "Apron on, optimism high. What could possibly go wrong?"
+  },
+  {
+    "id": "cook_start_3",
+    "text": "I'm following the recipe this time. Please document this historic moment."
+  },
+  {
+    "id": "cook_done_1",
+    "text": "Look at that! Restaurant quality, if the restaurant is very forgiving."
+  },
+  {
+    "id": "cook_done_2",
+    "text": "I made dinner and the smoke alarm stayed quiet. That's personal growth."
+  },
+  {
+    "id": "cook_done_3",
+    "text": "Gordon Ramsay, please remain calm. There is a new chef in town."
+  },
+  {
+    "id": "cook_burned_1",
+    "text": "Well, dinner is now a small piece of modern art. Very dark modern art."
+  },
+  {
+    "id": "cook_burned_2",
+    "text": "I said extra crispy, not a geological specimen."
+  },
+  {
+    "id": "cook_burned_3",
+    "text": "Congratulations, Olivia. You've invented food that comes with its own charcoal."
+  },
+  {
+    "id": "cook_eat_1",
+    "text": "Mmm. Compliments to the chef. Oh, wait, that's me!"
+  },
+  {
+    "id": "cook_eat_2",
+    "text": "Delicious! And I didn't even have to tip myself."
+  },
+  {
+    "id": "cook_eat_3",
+    "text": "This is why I grow vegetables. The garden finally pays rent."
+  }
+]

@@ -35,17 +35,17 @@ function edited() {
 async function run(all) {
   if(busy)return;
   busy=true;
-  const buttons=[el("episode-render"),el("season-render"),el("season-two-render"),el("season-three-render"),el("garden-render")];
+  const buttons=[el("episode-render"),el("season-render"),el("season-two-render"),el("season-three-render"),el("garden-render"),el("cooking-render")];
   buttons.forEach(b=>b.disabled=true);
   const status=el("episode-status");
   const started=Date.now();
   const timer=setInterval(()=>status.textContent="Generating on local GPU… "+Math.floor((Date.now()-started)/1000)+" seconds. Keep Studio open.",1000);
   try {
-    if(all==="garden") {
-      const res=await fetch("/api/garden/render",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({game_path:el("episode-path").value})});
+    if(all==="garden" || all==="cooking") {
+      const res=await fetch("/api/"+all+"/render",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({game_path:el("episode-path").value})});
       const data=await res.json();
       if(!res.ok)throw Error(typeof data.detail==="string"?data.detail:JSON.stringify(data.detail));
-      status.textContent="Garden complete: "+data.files.filter(f=>f.status==="generated").length+" generated, "+data.files.filter(f=>f.status==="skipped").length+" preserved. Saved directly to game.";
+      status.textContent=(all==="garden"?"Garden":"Cooking")+" complete: "+data.files.filter(f=>f.status==="generated").length+" generated, "+data.files.filter(f=>f.status==="skipped").length+" preserved. Saved directly to game.";
       return;
     }
     const episodes=all==="season3"?catalog.filter(ep=>ep.number>=21&&ep.number<=30):all==="season2"?catalog.filter(ep=>ep.number>=11&&ep.number<=20):all?catalog:[edited()];
@@ -68,4 +68,5 @@ el("season-render").addEventListener("click",()=>run(true));
 el("season-two-render").addEventListener("click",()=>run("season2"));
 el("season-three-render").addEventListener("click",()=>run("season3"));
 el("garden-render").addEventListener("click",()=>run("garden"));
+el("cooking-render").addEventListener("click",()=>run("cooking"));
 init().catch(e=>el("episode-status").textContent=e.message);
