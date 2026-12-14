@@ -13,7 +13,7 @@ CATALOG = Path(__file__).with_name("episodes.json")
 DEFAULT_GAME = Path.home() / "Downloads" / "projetos" / "Games" / "My-Dream-Home"
 
 class Line(BaseModel):
-    character: Literal["Olivia", "Sophie"]
+    character: Literal["Olivia", "Sophie", "Victoria", "Camille"]
     text: str = Field(min_length=1, max_length=3000)
     style: Literal["Conversational", "Dramatic", "Comedy", "Heartfelt", "Whisper", "Energetic"] = "Conversational"
     intensity: int = Field(default=3, ge=1, le=5)
@@ -39,6 +39,10 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
     def catalog():
         return {"episodes": json.loads(CATALOG.read_text(encoding="utf-8")), "game_path": str(DEFAULT_GAME)}
 
+    @app.get("/api/victoria/episodes")
+    def victoria_episodes():
+        return {"episodes": json.loads(Path(__file__).with_name("victoria_episodes.json").read_text(encoding="utf-8")), "game_path": str(DEFAULT_GAME)}
+
     @app.post("/api/episodes/render")
     def render(batch: Batch):
         root = Path(batch.game_path).expanduser().resolve()
@@ -50,7 +54,11 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
         try:
             engine.device()
             for episode in batch.episodes:
-                folder = root / "audio" / "conversations" / f"episode_{episode.number:02d}"
+                characters = {line.character for line in episode.lines}
+                is_victoria = characters <= {"Victoria", "Camille"}
+                if not is_victoria and not characters <= {"Olivia", "Sophie"}:
+                    raise ValueError("Do not mix character pairs in one episode.")
+                folder = (root / "audio" / "victoria" / "episodes" if is_victoria else root / "audio" / "conversations") / f"episode_{episode.number:02d}"
                 folder.mkdir(parents=True, exist_ok=True)
                 for i, line in enumerate(episode.lines, 1):
                     target = folder / f"{i:02d}_{line.character.lower()}.wav"
@@ -59,9 +67,9 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
                             raise RuntimeError(f"Existing invalid WAV: {target}. Move it aside before retrying.")
                         results.append({"file": str(target), "status": "skipped"})
                         continue
-                    request = SpeechRequest(text=line.text, speaker="Sohee" if line.character == "Olivia" else "Serena",
+                    request = SpeechRequest(text=line.text, speaker={"Olivia":"Sohee","Sophie":"Serena","Victoria":"Vivian","Camille":"Ono_Anna"}[line.character],
                         language="English", style=line.style, intensity=line.intensity, pace="Natural",
-                        direction="Natural funny best-friend dialogue, no narrator or spoken stage directions.")
+                        direction={"Victoria":"Elegant poised dry wit, natural conversational English, understated comic timing.", "Camille":"Glamorous expressive best friend, lively dramatic comic timing, natural English, no exaggerated accent."}.get(line.character,"Natural funny best-friend dialogue, no narrator or spoken stage directions."))
                     audio = render_wav(engine, request)
                     with tempfile.NamedTemporaryFile(dir=folder, suffix=".part", delete=False) as temp:
                         temp.write(audio)

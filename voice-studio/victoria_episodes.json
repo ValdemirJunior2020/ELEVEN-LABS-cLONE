@@ -1,0 +1,2162 @@
+[
+  {
+    "number": 1,
+    "title": "The Designer Disaster",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Camille, why is there a photograph of my client's bathroom on your boutique's website?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Because I thought it was a luxury handbag display!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That is a toilet roll holder, darling.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "It was gold! How was I supposed to know?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Did anyone actually order one?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Three people. One requested matching earrings.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Please tell me you refunded them.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I offered a home accessories collection instead.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "You have accidentally launched a plumbing business.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Imagine the profit margins!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Camille, step away from the bathroom accessories.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "The $2,000 Handbag",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Tell me you did not spend two thousand dollars on a handbag.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I didn't spend it. I invested it.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Does the investment carry groceries?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Absolutely not. That would ruin the lining.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "What exactly does it hold?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "My lipstick, my dignity, and a very small financial crisis.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I assume the receipt is still inside.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "No. The receipt was emotionally damaging.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "You could have bought an excellent sofa.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "But I cannot carry a sofa to lunch!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Fair point. Still, your handbag needs a job.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Champagne Problems",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "You sound unusually cheerful today.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "My champagne delivery arrived! There is one tiny problem.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Define tiny.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "They sent twenty-four bottles instead of two.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Have you contacted the shop?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Yes. They said someone ordered a wedding package.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Are you getting married without telling me?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "No, but I might marry the delivery driver.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Please arrange a return before you arrange a wedding.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Fine. Can we keep the little ribbon?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Only if you promise not to order the honeymoon package.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "The Dinner Party From Hell",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "How was your elegant dinner party?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "A guest brought a live lobster as a hostess gift.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Alive?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "It escaped into my kitchen.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "What did you do?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I named him Philippe and canceled the seafood course.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "And the guests?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "They watched me negotiate with a lobster using a wooden spoon.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I hope Philippe is safely with someone who can care for him.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "The fishmonger collected him. I miss him already.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Your next dinner party should be strictly vegetarian.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "The Handsome Architect",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "I met the architect for my new project today.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Was he talented? Or handsome? Please prioritize.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He was both, which is terribly inconvenient.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Did he flirt with you?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He complimented my choice of marble.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Victoria! That is practically a proposal in your industry.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He also noticed the incorrect floor measurements.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Oh. A man who can read a tape measure.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We are meeting again on Thursday.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Wear something structurally irresistible.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I shall wear a professional outfit, you menace.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "The Boutique Scandal",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Why is everyone discussing your boutique online?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "A mannequin wore the same dress as a celebrity at a gala.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "And?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "The mannequin got better reviews.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Please tell me this isn't your marketing campaign.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Not yet. I'm considering giving her a name.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Your mannequin has an agent now, doesn't she?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Her name is Monique. She refuses interviews.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Naturally. Very exclusive.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Should I raise her modeling fee?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Camille, she is literally working for nothing.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "An Unexpected Delivery",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "There is a enormous box outside my front door.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Is it mine? I have been shopping emotionally.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "It has my name but no sender.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Open it! Carefully. Elegantly. Immediately.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "It's a miniature brass door with a tiny silver key.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Is someone proposing to a dollhouse?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "There's a card. For the designer who sees what others miss.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "That sounds deliciously mysterious.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I recognize the brasswork from the old town showroom.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "We must investigate, preferably after lunch.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I shall bring the key. You bring your discretion.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "The Neighbor's Secret",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "My neighbor asked me to keep something confidential.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I am already sitting down.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He has been taking ballroom dancing lessons.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Is that the secret?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He practices with a mop named Isabella.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Oh, I adore him!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He wants me to design a little dance studio.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "With mirrors? And dramatic lighting?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Of course. Even Isabella deserves good acoustics.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "May I attend the opening night?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Only if you promise not to ask the mop to dance.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "title": "The Worst Fashion Show",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Camille, I saw your fashion show photographs.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Then you saw the incident with the wind machine.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The model's hat was airborne.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "It landed in the mayor's dessert.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Did the mayor complain?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "He said it was the most interesting pudding he'd ever had.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "At least your collection made an impression.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "The hat now has its own social media account.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "And your sales?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Sold out. Apparently disaster is fashionable.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Finally, a business strategy you understand.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "title": "An Invitation to Paris",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "A letter arrived from a Paris design society.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Paris? Darling, pack the good shoes!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "It invites me to an exhibition of historic interiors.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Does it mention the brass key?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes. It says to bring the object entrusted to me.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "This is no ordinary invitation.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "There is a photograph of a room with a missing emerald ornament.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Perhaps the little door belongs there.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I'll contact the society before making arrangements.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Fine. But I am already practicing my airport outfit.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Camille, this is an investigation, not a runway.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "title": "The Anonymous Client",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Someone has commissioned me to restore a private drawing room.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "How private are we talking?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The client uses only the initials E. L.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Elegant initials! Possibly a mysterious millionaire.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The contract includes a photograph of that little brass door.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Our Paris mystery has followed you home.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The client wants its original design restored.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Do they know you have the key?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "They specifically requested it remain in my possession.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I have goosebumps. Very sophisticated goosebumps.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We'll investigate through the official project contact.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "title": "The Emerald Ring",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "I found an old ring in the drawing room inventory.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Please say emerald. I've prepared a dramatic reaction.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "An emerald, set in gold, with a tiny engraved letter.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I knew it! What letter?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "L. The inventory says it belongs to the estate.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Do not put it on. That is how novels begin.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I photographed it and returned it to the curator.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "You are ruining all my dramatic instincts.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The curator recognized the mark on my brass key.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "So the ring and the door are connected!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Exactly. And someone should have told us sooner.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "title": "The Private Auction",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The curator invited us to a private auction.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I have already selected an outfit.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We are observing, not buying.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "You say that as though observing has never cost me money.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The auction catalogue includes a miniature cabinet.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Does it have a brass door?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A matching one, according to the photograph.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "We should sit very close to the front.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We should sit somewhere your hands cannot be mistaken for bids.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I'll hold my handbag with both hands.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Finally, a practical use for that expensive thing.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "title": "The Woman in Red",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "A woman in a red coat approached me at the auction.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Please tell me she had a mysterious accent.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "She introduced herself as Elise Laurent.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Laurent? That is my surname!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A coincidence, she said. Her family collected miniature furniture.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Did she know about the emerald ring?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "She said it was her grandmother's, but the estate records needed correcting.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Why did she choose you?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "She recognized the key from a photograph in the design society archive.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I want to meet this woman.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We shall meet at the curator's office, with the records present.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "title": "The Missing Painting",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The drawing room inventory lists a painting that isn't there.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "A stolen masterpiece? My favorite kind of inconvenience.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The curator thinks it was lent to a museum decades ago.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Then why is nobody sure?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The loan records were damaged in a flood.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Perhaps the painting holds a clue.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The old photograph shows the miniature cabinet beneath it.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "We must find the museum's copy of the records.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I've already requested them.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "You are distressingly efficient for a mystery heroine.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Someone has to do the paperwork, darling.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "title": "A Dangerous Secret",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Elise told me why her family stopped displaying the cabinet.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Was it haunted?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "No. A former dealer forged its provenance.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Oh. Financial ghosts. Much worse.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Her grandmother hid the original documents behind a tiny brass door.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "And you have the key!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes, but the estate must authorize opening the cabinet.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I suppose smashing it would be frowned upon.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "By everyone with taste and a law degree.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Fine. I shall practice patience.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That may be our greatest mystery yet.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "title": "The Midnight Phone Call",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Camille, why are you calling at midnight?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "The curator emailed! The museum found the old loan records!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That could have waited until breakfast.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "But the painting was returned to the family in nineteen eighty-two.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Then we can trace it through the estate.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "There is a photograph of a handwritten note on the back.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "What does it say?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "To my daughter Elise, may the truth always find its home.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That sounds like her grandmother's message.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Are you awake now?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes. And tomorrow you owe me a very large coffee.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "title": "The Architect's Confession",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The architect finally told me something interesting.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "He loves you!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "His grandfather worked on the original drawing room restoration.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Oh. Less romantic, but continue.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He has old plans that show a concealed cabinet compartment.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Does that match the brass door?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Perfectly. He offered to share the plans with the curator.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "A handsome man with useful archives. Wonderful.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He also asked me to dinner.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "VICTORIA! I knew it!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I am beginning to regret sharing information with you.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "title": "The Unexpected Heiress",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The estate records have finally been corrected.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Tell me Elise inherited a castle.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Not a castle. The cabinet and the emerald ring belong to her.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "That is still an excellent Tuesday.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "She wants the cabinet restored and displayed publicly.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "With her grandmother's original documents?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes. The curator opened it with permission, and they were inside.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "We solved the mystery!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Elise and the archivists did most of the work.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Let me have this moment, Victoria.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Fine. Your contribution was exceptional handbag supervision.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "title": "The Golden Invitation",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Elise sent us an invitation to the exhibition opening.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Does it require evening wear?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Naturally. The restored cabinet will be unveiled.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "We should wear matching emeralds.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We should not compete with the exhibit.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I could wear a very small emerald.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "How small?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "The size of a modest walnut.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Camille, a walnut is not a jewelry measurement.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Then I shall wear a tasteful hazelnut.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I cannot believe that is an improvement.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "title": "The Rival Designer",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "I have a new competitor for the hotel styling project.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Does she have taste?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Unfortunately, excellent taste.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "How inconsiderate of her.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Her proposal is bold and modern. Mine is timeless.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Then let the client choose. You needn't become enemies.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That is surprisingly mature advice.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I read it on a cushion in my boutique.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Regardless, I shall focus on the brief.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "And perhaps buy a victory dress in advance?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A sensible budget first, my dear.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "title": "A Million-Dollar Opportunity",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The hotel owner requested a full design proposal.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "How full?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Forty rooms, public spaces, and a very substantial renovation budget.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "My goodness. Are we rich?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The renovation budget belongs to the client.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Oh. I was mentally buying a yacht.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I still need to win the contract.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Your designs are magnificent. Your spreadsheets are frightening.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Both qualities are useful in business.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I can help you celebrate when it's signed.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Exactly. When it's signed, not before.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "title": "Camille's Big Mistake",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "I accidentally sent my supplier the wrong fabric order.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "How wrong?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Two hundred meters of leopard print instead of linen.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Camille. That is an ecosystem.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I thought the product code looked elegant.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Can you amend the order?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes, but I need to call before they ship.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Then call them now.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "What if I launch a safari collection?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "What if you avoid losing money?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Fine. There goes my imaginary jungle empire.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "title": "The Luxury Hotel Project",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "I won the hotel design contract!",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I am screaming quietly because customers are here!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We have milestones, a budget, and a deadline.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "And a fabulous reason to celebrate.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "One room will be a prototype before the others proceed.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I volunteer to test the pillows.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "The hotel will have professional reviewers.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I can be extremely professional around a pillow.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "You can attend the opening if all goes well.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I shall practice looking effortlessly impressed.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That should be easy. You already look effortlessly expensive.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "title": "An Unwelcome Guest",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "A former dealer from the cabinet dispute appeared at my presentation.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Oh no. The man with the questionable records?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes. He asked to speak privately.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Did you?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I directed him to the curator's official contact.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Good. No private drama in a public lobby.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He offered an apology through the estate representative.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "That sounds better than a confrontation.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Elise will decide whether to respond.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "And we shall stay out of it.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "For once, darling, that is precisely the plan.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "title": "The Secret Contract",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "My architect asked me to review a confidential document.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "A secret contract?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A legitimate design collaboration, subject to client approval.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "You say that with such disappointment.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I insist we disclose our roles and fees clearly.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Business transparency. The least dramatic kind of romance.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "It protects both of us and the client.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "You really are the grown-up in this friendship.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "He asked me to dinner afterward.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Aha! Separate contract, separate date!",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes. And neither requires your signature.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "title": "A Weekend in Monaco",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The design society invited me to a weekend conference in Monaco.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I am already emotionally on the Riviera.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "It's a professional conference, Camille.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I can professionally admire expensive sunglasses.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "There are three seminars and a showroom visit.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Fine. I shall schedule my dramatic entrance between them.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We are setting a sensible travel budget.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Can elegance be a budget category?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "No, but meals and transport can.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "You make everything so practical.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That's why I can afford to enjoy myself.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "title": "The Final Presentation",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Tomorrow is the hotel's final design presentation.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Are you nervous?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A little. The mock-up room is ready, and the costs are documented.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Then you have done everything you can.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Thank you. That is genuinely helpful.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I also made you a lucky charm.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Is it tasteful?",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "A tiny golden tape measure.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "That is surprisingly appropriate.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I knew you would love it.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "I do. Now please don't order two hundred of them.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "title": "An Unexpected Friendship",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "The hotel owner introduced me to another talented designer.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Your rival?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Yes. She offered to collaborate on a community design project.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "How beautifully unexpected.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We have different styles, but complementary skills.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Like us! I bring drama, you bring sensible invoices.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "There is more to you than drama, darling.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Careful. I may become emotional.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "We can build something good together.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "I shall bring flowers to your first meeting.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Bring yourself. The flowers are optional.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "title": "A Call From Olivia",
+    "lines": [
+      {
+        "character": "Victoria",
+        "text": "Camille, I received a lovely message from a woman named Olivia.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Is she a designer?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A graphic designer living in another Rosewood Cottage.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Another cottage? The world is getting wonderfully small.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "She heard about the hotel project and offered congratulations.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "We should invite her for tea someday.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "A lovely idea. I think you would like her friend Sophie.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Does Sophie enjoy drama?",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Apparently she has a remarkable talent for it.",
+        "style": "Comedy",
+        "intensity": 3
+      },
+      {
+        "character": "Camille",
+        "text": "Finally! A woman who understands my gifts.",
+        "style": "Dramatic",
+        "intensity": 4
+      },
+      {
+        "character": "Victoria",
+        "text": "Oh dear. The two of you may require your own insurance policy.",
+        "style": "Comedy",
+        "intensity": 3
+      }
+    ]
+  }
+]

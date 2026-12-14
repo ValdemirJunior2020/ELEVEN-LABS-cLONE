@@ -70,22 +70,15 @@
         </div>
       </section>
       <section class="panel" id="episode-studio">
-        <h2>My Dream Home — Episode Studio</h2>
-        <p>Olivia: Sohee · Expressive | Sophie: Serena · Warm</p>
+        <h2>My Dream Home — Victoria &amp; Camille</h2>
+        <p>Victoria: Vivian · Crisp | Camille: Ono Anna · Playful</p>
         <label>Game folder<input id="episode-path" type="text"></label>
         <label>Episode<select id="episode-select"></select></label>
-        <label>Editable dialogue (Olivia: or Sophie: per line)<textarea id="episode-script" rows="12"></textarea></label>
-        <label>Episode title<input id="episode-title"></label>
-        <label>Episode number<input id="episode-number" type="number" min="1" max="999"></label>
-        <button type="button" id="episode-render" class="generate">Generate episode WAVs</button>
-        <button type="button" id="season-render" class="button">Generate all episodes (missing WAVs only)</button>
-        <button type="button" id="season-two-render" class="button">Generate Season 2 (episodes 11–20)</button>
-        <button type="button" id="season-three-render" class="button">Generate Season 3 (episodes 21–30)</button>
-        <button type="button" id="garden-render" class="button">Generate Olivia Garden Voice Pack (33 WAVs)</button>
-        <button type="button" id="cooking-render" class="button">Generate Olivia Cooking Voice Pack (12 WAVs)</button>
-        <button type="button" id="victoria-preview" class="button">Generate Victoria Voice Preview (3 WAVs)</button>
-        <button type="button" id="victoria-render" class="generate">Generate Victoria Full Voice Pack (188 WAVs)</button>
-        <p>Victoria: Vivian · Crisp, elegant delivery. Separate character folders. Existing recordings are preserved; rerun to generate only missing WAVs. Preview is included in full pack.</p>
+        <label>Dialogue<textarea id="episode-script" rows="12" readonly></textarea></label>
+        <button type="button" id="episode-render" class="button">Generate selected episode</button>
+        <button type="button" id="season-render" class="generate">Generate all 30 episodes (330 WAVs)</button>
+        <p>Existing WAVs are preserved. Exports directly to audio/victoria/episodes. Olivia's recordings are untouched.</p>
+        <progress id="episode-progress" max="330" value="0" style="width:100%"></progress>
         <p id="episode-status" role="status" aria-live="polite"></p>
       </section>
     </main>
