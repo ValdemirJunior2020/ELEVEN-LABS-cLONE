@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 from fastapi import HTTPException
 
 CATALOG = Path(__file__).with_name("episodes.json")
+CHARACTER_PRESETS = json.loads(Path(__file__).with_name("character_presets.json").read_text(encoding="utf-8"))
 DEFAULT_GAME = Path.home() / "Downloads" / "projetos" / "Games" / "My-Dream-Home"
 
 class Line(BaseModel):
@@ -39,6 +40,10 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
     def catalog():
         return {"episodes": json.loads(CATALOG.read_text(encoding="utf-8")), "game_path": str(DEFAULT_GAME)}
 
+    @app.get("/api/character-presets")
+    def character_presets():
+        return CHARACTER_PRESETS
+
     @app.get("/api/victoria/episodes")
     def victoria_episodes():
         return {"episodes": json.loads(Path(__file__).with_name("victoria_episodes.json").read_text(encoding="utf-8")), "game_path": str(DEFAULT_GAME)}
@@ -67,9 +72,12 @@ def install_episode_routes(app, engine, SpeechRequest, render_wav):
                             raise RuntimeError(f"Existing invalid WAV: {target}. Move it aside before retrying.")
                         results.append({"file": str(target), "status": "skipped"})
                         continue
-                    request = SpeechRequest(text=line.text, speaker={"Olivia":"Sohee","Sophie":"Serena","Victoria":"Vivian","Camille":"Ono_Anna"}[line.character],
-                        language="English", style=line.style, intensity=line.intensity, pace="Natural",
-                        direction={"Victoria":"Elegant poised dry wit, natural conversational English, understated comic timing.", "Camille":"Glamorous expressive best friend, lively dramatic comic timing, natural English, no exaggerated accent."}.get(line.character,"Natural funny best-friend dialogue, no narrator or spoken stage directions."))
+                    settings = dict(CHARACTER_PRESETS[line.character])
+                    if not is_victoria:
+                        settings["style"] = line.style
+                        settings["intensity"] = line.intensity
+                        settings["direction"] = "Natural funny best-friend dialogue, no narrator or spoken stage directions."
+                    request = SpeechRequest(text=line.text, **settings)
                     audio = render_wav(engine, request)
                     with tempfile.NamedTemporaryFile(dir=folder, suffix=".part", delete=False) as temp:
                         temp.write(audio)

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nexus Voice Studio</title>
   <link rel="stylesheet" href="/assets/studio.css">
-  <script type="module" src="/assets/studio.js"></script>
+  <script type="module" src="/assets/studio.js?v=character-presets-2"></script>
 </head>
 <body>
   <header class="topbar">
@@ -75,8 +75,8 @@
         <label>Game folder<input id="episode-path" type="text"></label>
         <label>Episode<select id="episode-select"></select></label>
         <label>Dialogue<textarea id="episode-script" rows="12" readonly></textarea></label>
-        <button type="button" id="episode-render" class="button">Generate selected episode</button>
-        <button type="button" id="season-render" class="generate">Generate all 30 episodes (330 WAVs)</button>
+        <button type="button" id="episode-render" class="button" disabled>Generate selected episode</button>
+        <button type="button" id="season-render" class="generate" disabled>Generate all 30 episodes (330 WAVs)</button>
         <p>Existing WAVs are preserved. Exports directly to audio/victoria/episodes. Olivia's recordings are untouched.</p>
         <progress id="episode-progress" max="330" value="0" style="width:100%"></progress>
         <p id="episode-status" role="status" aria-live="polite"></p>
@@ -86,6 +86,8 @@
     <aside aria-label="Performance controls and saved audios">
       <section class="panel direction" id="direction">
         <h2>Performance</h2>
+        <label>Saved character<select id="character-preset"><option value="">Custom voice</option><option>Olivia</option><option>Sophie</option><option>Victoria</option><option>Camille</option></select></label>
+        <p id="character-preset-note" class="muted">Select a character to restore their fixed voice settings.</p>
         <div class="fields">
           <label>Voice
             <select name="speaker" form="speech-form">
@@ -145,6 +147,6 @@
       </section>
     </aside>
   </div>
-<script type="module" src="/assets/episodes.js"></script>
+<script type="module" src="/assets/episodes.js?v=character-presets-2"></script>
 </body>
 </html>

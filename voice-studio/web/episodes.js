@@ -5,17 +5,20 @@ function selectEpisode() {
   if(ep) el("episode-script").value=ep.lines.map(l=>l.character+": "+l.text).join("\n");
 }
 async function init() {
-  const res=await fetch("/api/victoria/episodes");
-  if(!res.ok) throw Error("Restart Voice Studio to load Victoria and Camille.");
+  const res=await fetch("/api/victoria/episodes",{cache:"no-store"});
+  if(!res.ok) throw Error(res.status===404?"Server is running an older version. Close the old Voice Studio terminal, restart START-AMD.bat, then refresh this page. (HTTP 404)":"Could not load Victoria and Camille episodes (HTTP "+res.status+").");
   const data=await res.json();catalog=data.episodes;
   el("episode-path").value=data.game_path;
   for(const [i,ep] of catalog.entries()){
     const option=document.createElement("option");option.value=i;option.textContent=ep.number+" — "+ep.title;el("episode-select").append(option);
   }
   selectEpisode();
+  el("episode-render").disabled=false;el("season-render").disabled=false;
+  el("episode-status").textContent=catalog.length+" episodes ready. Select one or generate all.";
 }
 async function run(all) {
-  if(busy||!catalog.length)return;
+  if(busy)return;
+  if(!catalog.length){el("episode-status").textContent="Episode catalog unavailable. Restart the updated server.";return;}
   busy=true;
   const controls=["episode-render","season-render","episode-select","episode-path"].map(el);
   controls.forEach(b=>b.disabled=true);

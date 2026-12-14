@@ -172,6 +172,7 @@ form.addEventListener("submit", async (event) => {
   const button = find("generate");
   if (button.disabled) return;
   const settings = Object.fromEntries(new FormData(form));
+  if(characterPresets[characterPicker.value]) Object.assign(settings,characterPresets[characterPicker.value]);
   settings.text = settings.text.trim();
   settings.intensity = Number(settings.intensity);
   if (!settings.text) {
@@ -250,3 +251,26 @@ new ResizeObserver(drawWaveform).observe(canvas);
 updateCount();
 void showEngine();
 void loadTakes();
+
+const characterPresets = {"Olivia":{"speaker":"Sohee","language":"English","style":"Comedy","intensity":3,"pace":"Natural","direction":"Warm playful Olivia, subtle comedic timing, natural conversational delivery. No narrator."},"Sophie":{"speaker":"Serena","language":"English","style":"Dramatic","intensity":5,"pace":"Natural","direction":"Expressive best-friend dialogue, lively dramatic reactions, natural English. No narrator."},"Victoria":{"speaker":"Vivian","language":"English","style":"Comedy","intensity":3,"pace":"Natural","direction":"Victoria: poised, warm, elegant, confident, dry wit, natural English delivery, subtle pauses, no exaggerated accent, no narrator."},"Camille":{"speaker":"Ono_Anna","language":"English","style":"Dramatic","intensity":4,"pace":"Natural","direction":"Glamorous expressive best friend, lively dramatic comic timing, natural English, no exaggerated accent. No narrator."}};
+const characterPicker = find("character-preset");
+const presetControls = Array.from(document.querySelectorAll('[form="speech-form"]')).filter(node=>["speaker","language","style","pace","intensity","direction"].includes(node.name));
+function applyCharacterPreset() {
+  const name=characterPicker.value, p=characterPresets[name];
+  for(const node of presetControls) node.disabled=false;
+  if(p){
+    for(const node of presetControls){
+      if(node.type==="radio") node.checked=node.value===p[node.name];
+      else node.value=String(p[node.name]);
+      // Disabled form inputs are omitted by FormData; submit restores canonical values below.
+      node.disabled=true;
+    }
+    find("intensity-display").value=p.intensity+" / 5";
+    find("warrior-hint").hidden=true;
+    find("character-preset-note").textContent=name+" · "+p.speaker.replaceAll("_"," ")+" · "+p.style+" · "+p.intensity+"/5 · Fixed settings";
+  }else find("character-preset-note").textContent="Custom voice — settings editable.";
+  try{localStorage.setItem("dreamhome-character-preset",name);}catch{}
+}
+characterPicker.addEventListener("change",applyCharacterPreset);
+try{const saved=localStorage.getItem("dreamhome-character-preset");if(saved && characterPresets[saved])characterPicker.value=saved;}catch{}
+applyCharacterPreset();

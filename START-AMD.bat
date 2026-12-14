@@ -30,6 +30,12 @@ if errorlevel 1 goto broken_env
 "%STUDIO_PY%" -u voice-studio\setup_amd.py
 if errorlevel 1 goto failed
 
+powershell -NoProfile -Command "if (Get-NetTCPConnection -LocalPort 8776 -State Listen -ErrorAction SilentlyContinue) { exit 1 }"
+if errorlevel 1 (
+  echo [ERROR] Port 8776 is already in use. Close the previous Voice Studio terminal before restarting.
+  echo Do not terminate an active audio render.
+  goto failed
+)
 echo Open http://127.0.0.1:8776 when the server is ready.
 "%STUDIO_PY%" voice-studio\studio.py --amd
 if errorlevel 1 goto failed

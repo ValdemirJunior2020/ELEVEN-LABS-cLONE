@@ -1,0 +1,34 @@
+{
+  "Olivia": {
+    "speaker": "Sohee",
+    "language": "English",
+    "style": "Comedy",
+    "intensity": 3,
+    "pace": "Natural",
+    "direction": "Warm playful Olivia, subtle comedic timing, natural conversational delivery. No narrator."
+  },
+  "Sophie": {
+    "speaker": "Serena",
+    "language": "English",
+    "style": "Dramatic",
+    "intensity": 5,
+    "pace": "Natural",
+    "direction": "Expressive best-friend dialogue, lively dramatic reactions, natural English. No narrator."
+  },
+  "Victoria": {
+    "speaker": "Vivian",
+    "language": "English",
+    "style": "Comedy",
+    "intensity": 3,
+    "pace": "Natural",
+    "direction": "Victoria: poised, warm, elegant, confident, dry wit, natural English delivery, subtle pauses, no exaggerated accent, no narrator."
+  },
+  "Camille": {
+    "speaker": "Ono_Anna",
+    "language": "English",
+    "style": "Dramatic",
+    "intensity": 4,
+    "pace": "Natural",
+    "direction": "Glamorous expressive best friend, lively dramatic comic timing, natural English, no exaggerated accent. No narrator."
+  }
+}
